@@ -1,15 +1,15 @@
 {
-  "date": "08 Dec 2026",
-  "generated_at": "2026-12-08 21:55 UTC",
-  "next_trading_day": "09 Dec 2026 (Wednesday)",
+  "date": "10 Dec 2026",
+  "generated_at": "2026-12-10 00:50 UTC",
+  "next_trading_day": "11 Dec 2026 (Friday)",
   "market": {
-    "close": 25921.19921875,
-    "open": 25726.900390625,
-    "high": 25921.19921875,
-    "low": 25677.0,
-    "prev_close": 25698.900390625,
-    "change": 222.3,
-    "change_pct": 0.87,
+    "close": 25935.349609375,
+    "open": 25885.150390625,
+    "high": 26142.05078125,
+    "low": 25873.94921875,
+    "prev_close": 25921.19921875,
+    "change": 14.15,
+    "change_pct": 0.05,
     "week_52_high": 26328.55078125,
     "week_52_low": 22231.80078125
   },
@@ -17,32 +17,32 @@
     "signal": "LONG",
     "confidence": "STRONG",
     "action": "BUY / HOLD \u2014 Nifty ETF (NIFTYBEES)",
-    "prob_up": 64.0,
-    "prob_down": 36.0,
+    "prob_up": 70.8,
+    "prob_down": 29.2,
     "hist_accuracy": 60.3,
-    "pred_close": 25055.8,
-    "pred_high": 24883.37,
-    "pred_low": 24624.55,
-    "pred_change": -865.4,
-    "pred_change_pct": -3.34
+    "pred_close": 25203.15,
+    "pred_high": 25288.01,
+    "pred_low": 25168.44,
+    "pred_change": -732.2,
+    "pred_change_pct": -2.82
   },
   "indicators": {
-    "rsi_14": 59.24,
+    "rsi_14": 58.23,
     "rsi_note": "NEUTRAL",
-    "bb_pctb": 0.801,
-    "macd_hist": -56.69,
+    "bb_pctb": 0.787,
+    "macd_hist": -57.63,
     "macd_note": "BEARISH",
-    "volatility_20": 1.07,
-    "momentum_5d": -0.88,
-    "momentum_20d": 5.64,
-    "volume_ratio": 0.66,
-    "atr": 340.14,
-    "bull_regime": false,
-    "regime": "BEAR",
-    "ma_50": 23965.89,
-    "ma_200": 24003.89,
-    "bb_upper": 26178.33,
-    "bb_lower": 24885.47
+    "volatility_20": 0.99,
+    "momentum_5d": 0.16,
+    "momentum_20d": 3.62,
+    "volume_ratio": 0.97,
+    "atr": 342.57,
+    "bull_regime": true,
+    "regime": "BULL",
+    "ma_50": 24015.66,
+    "ma_200": 24004.53,
+    "bb_upper": 26202.1,
+    "bb_lower": 24952.21
   },
   "macro": {
     "macro_repo_rate": 6.25,
@@ -58,26 +58,6 @@
     "count": 100,
     "sentiment": "BULLISH",
     "headlines": [
-      {
-        "title": "Top Economists See Bigger India Rate Hike on Growth, Inflation",
-        "source": "Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUNTdHI2WTNkbzQyYVFSN2k4RV9XMDJUNWw2NGd5WlVoVXJiUDl1Z3NHRkJLWFMzZjNVVTVfN2lBQ2ZXajN0UlJkdWstcUt6dU9nR2llWEFiRnJfZ1FMc3UyYU1uTnZLUDFFT29CN1pBbW44cldhOGsxVUlUZXU4LUlsYlpncEJKVFBjc3NCTjJ3Y0pIeGpMcURpTHhEa1RSYXI1dk9RT1cwa0c3am9BQkxR?oc=5",
-        "published": "Tue, 01 Dec 2026 10:37:38 GMT",
-        "published_iso": "2026-12-01T10:37:38Z",
-        "age": "23h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-02 10:27 UTC"
-      },
-      {
-        "title": "'Rural slowdown and inflation risks cloud India\u2019s 7.9 pc Q2 GDP surge'",
-        "source": "The Federal",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVhLamI0SE1zUEdiclZCNWRGd3lJTjZzeGoySGs4MVFmQXlYZUctTk5oSzJSakVqcm43ZTFQb1VXaHR2RzZkWVZIVzNEeXY1YjNUb09WQko2X0E2b0VUcXBCRURuazFMUkNSMGx2bHgyYTlQX2VjUjh4RmZNMG1vdEJ3UlktTG5Ldmg2VUdYeGs2ZjFWUml2TUZmSHNWTGY3T3NhZ1VCaw?oc=5",
-        "published": "Tue, 01 Dec 2026 14:11:04 GMT",
-        "published_iso": "2026-12-01T14:11:04Z",
-        "age": "20h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-02 10:27 UTC"
-      },
       {
         "title": "Why the US dollar is losing ground against the Indian rupee",
         "source": "The American Bazaar",
@@ -1057,6 +1037,26 @@
         "age": "12h ago",
         "priority": 1,
         "fetched_at": "2026-12-08 17:55 UTC"
+      },
+      {
+        "title": "RBI keeps repo rate unchanged at 5.25%, retains neutral policy stance",
+        "source": "DD News",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYVdNR3pSSEdvNWpvQmRQUE93bnc4NEZFbDVMNmc5VEJrOFJFUVYtWW9idk45V0lqWW95WUo5cVpDYzRhZkRyZ1k5SjRIRkphRnZ2UGtRaDFndEdvZkRmeUw1UFdna21uRFRsajhUTkNIYUtkczFzUzVxdnBWVDg0dkIxVEtTMW5fVkFSUFhKWGE5emRHdWlsdQ?oc=5",
+        "published": "Tue, 08 Dec 2026 18:47:47 GMT",
+        "published_iso": "2026-12-08T18:47:47Z",
+        "age": "22h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-09 17:44 UTC"
+      },
+      {
+        "title": "CareEdge Raises India's FY27 GDP Growth Forecast To 7.4%, Flags Inflation Risks",
+        "source": "BW Businessworld",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN0xHY3ZsMHhleFE2Xy13YXBISW5LQ0puVjdZN3VyLWhSdmNxRXpaV3E2NzJVcTdOekd6QVFwMGtJdXc0eGF5c0RRcFZCZVRVRlczRkdFekZpT0pOSjNDZjV2dGN1M3QyRXNiVVU1c0lVcml3ZVp2T21NTE9PNzg4QWt3Q0syUERtVV9JQW1xUUpPVU9WQnAtVXBLLWh6emdYRVU2ZXE3RGFMUmlxSlJFTmRkcFlnWUR2RXVEUUFn?oc=5",
+        "published": "Wed, 09 Dec 2026 01:30:05 GMT",
+        "published_iso": "2026-12-09T01:30:05Z",
+        "age": "16h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-09 17:44 UTC"
       }
     ]
   },
@@ -1067,10 +1067,10 @@
     "bear_points": []
   },
   "model_info": {
-    "training_days": 6240,
+    "training_days": 6241,
     "features_used": 27,
     "tech_features": 19,
     "macro_features": 8,
-    "recent_1y_accuracy": 48.41
+    "recent_1y_accuracy": 48.02
   }
 }
