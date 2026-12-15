@@ -1,48 +1,48 @@
 {
-  "date": "12 Dec 2026",
-  "generated_at": "2026-12-12 03:17 UTC",
-  "next_trading_day": "14 Dec 2026 (Monday)",
+  "date": "15 Dec 2026",
+  "generated_at": "2026-12-15 07:34 UTC",
+  "next_trading_day": "16 Dec 2026 (Wednesday)",
   "market": {
-    "close": 25921.80078125,
-    "open": 25590.349609375,
-    "high": 25953.900390625,
-    "low": 25549.900390625,
-    "prev_close": 25719.44921875,
-    "change": 202.35,
-    "change_pct": 0.79,
+    "close": 25941.75,
+    "open": 26017.19921875,
+    "high": 26050.19921875,
+    "low": 25815.25,
+    "prev_close": 25931.5,
+    "change": 10.25,
+    "change_pct": 0.04,
     "week_52_high": 26328.55078125,
     "week_52_low": 22231.80078125
   },
   "prediction": {
     "signal": "LONG",
-    "confidence": "STRONG",
-    "action": "BUY / HOLD \u2014 Nifty ETF (NIFTYBEES)",
-    "prob_up": 72.6,
-    "prob_down": 27.4,
-    "hist_accuracy": 60.3,
-    "pred_close": 25504.13,
-    "pred_high": 25480.22,
-    "pred_low": 25249.4,
-    "pred_change": -417.67,
-    "pred_change_pct": -1.61
+    "confidence": "MILD",
+    "action": "MILD BUY \u2014 small position only",
+    "prob_up": 56.5,
+    "prob_down": 43.5,
+    "hist_accuracy": 54.1,
+    "pred_close": 25708.1,
+    "pred_high": 25630.2,
+    "pred_low": 25322.67,
+    "pred_change": -233.65,
+    "pred_change_pct": -0.9
   },
   "indicators": {
-    "rsi_14": 51.97,
+    "rsi_14": 52.82,
     "rsi_note": "NEUTRAL",
-    "bb_pctb": 0.719,
-    "macd_hist": -76.08,
+    "bb_pctb": 0.702,
+    "macd_hist": -75.48,
     "macd_note": "BEARISH",
-    "volatility_20": 1.02,
-    "momentum_5d": 0.87,
-    "momentum_20d": 2.46,
-    "volume_ratio": 0.82,
-    "atr": 327.39,
+    "volatility_20": 1.0,
+    "momentum_5d": 0.02,
+    "momentum_20d": 2.57,
+    "volume_ratio": 0.0,
+    "atr": 291.8,
     "bull_regime": true,
     "regime": "BULL",
-    "ma_50": 24188.07,
-    "ma_200": 24008.15,
-    "bb_upper": 26235.19,
-    "bb_lower": 25119.67
+    "ma_50": 24318.81,
+    "ma_200": 24011.15,
+    "bb_upper": 26225.11,
+    "bb_lower": 25273.53
   },
   "macro": {
     "macro_repo_rate": 6.25,
@@ -56,368 +56,8 @@
   },
   "news": {
     "count": 100,
-    "sentiment": "MIXED",
+    "sentiment": "BULLISH",
     "headlines": [
-      {
-        "title": "NSE Nifty 50 closes at 25,613 after gap-up reversal",
-        "source": "Multibagg AI",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0k5ZHJuekF2bHV4UDdBTTRlRnBOeEtFd1B0b1JOaURLQ1Rlb0l4MmpVVzJwZ05DRVdkLW00ckJqdS1YNXl6WGM3OTc0ajA0SU5DQkh1M1lpU09jblh2VHNqY2RQVDRVa0o1RkxqV0JrVTFwNDVzWFFQRl9CNUNRdlY4eGl6cTF5c0o4dW9Wb3NQXzhLRmlOUG9GeDJtcksyR2c?oc=5",
-        "published": "Thu, 03 Dec 2026 20:32:34 GMT",
-        "published_iso": "2026-12-03T20:32:34Z",
-        "age": "12h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 08:53 UTC"
-      },
-      {
-        "title": "Crisil raises India's FY27 GDP growth forecast to 7.3%",
-        "source": "ETCFO.com",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEZFYkdWT1VEZGlqLTFuN2tMeGp5NzQyYlZUTE50cnRROFVabjZpYWZ3bEppVXZiU2NDeF83Z3cxQ3laTG5OUmxQb1UzN2FnVi0tX3BsekdJR1pZN2lyNFB1LVhNVnFuVUVzQ1Z4c2o1LS05azlsUFd4WV9hVVJaeGxpSnh3c2l6S3NoZ0VKdDVVYWdiWW5RcFFsX05uQUZDRjlVNHlHdVRfVGhxX1hQVEpIT0ZsZ2vSAbwBQVVfeXFMTUFhU1p5NHQxa3BGTWtJeVFjNGlRa0pYcnFTNmJjNmlqa2NjWUNIZXFDSGxObkhqN2hWWEEySDVwREVkd2FHU0J5aXUwVUszRlQtM3dKSWp4eG45RDNEZmJjeGFKVERUTW93VXBBVVZqTFR4aUZYbUh2MnZpRXoycF81SWpPaFBnaHZNMnFuTmhLRUF4Z29YS1JoNklvWG5wNVJITldCQnQwR2lNdHU0UTRiOXZ0Mmp2c0ZEMmo?oc=5",
-        "published": "Thu, 03 Dec 2026 21:14:27 GMT",
-        "published_iso": "2026-12-03T21:14:27Z",
-        "age": "21h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 18:50 UTC"
-      },
-      {
-        "title": "NSE\u2019s Nifty 50 closes slightly lower amid global cues and cautious sentiment",
-        "source": "Traders Union",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1FxQXowWFg1RDJ3S1lvZGU2T1cxQ19lWWtybGdxLW1sbkRpVzZ6OWxtajQxR2pIVFBMaVVsSDFMMlZIZXBjSzBkb2xqOUVIdndKQmJKQURSWVJ2TzJVWjF3eGJfNkNycjI1OF9XTDRjM284bDhqTVd3X0ZnZG9Eal9KVGNLM0VBTmxN?oc=5",
-        "published": "Fri, 04 Dec 2026 02:23:04 GMT",
-        "published_iso": "2026-12-04T02:23:04Z",
-        "age": "6h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 08:53 UTC"
-      },
-      {
-        "title": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns",
-        "source": "ANI News",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZWlDZFVNMnRXeV9LZDVCZE55T3VTd1I1cmlYRGNlZS15b3UxWkE1dkF2NlMxZk05VkRnZnpDc0xIaElya1JrMFF2M2JvTW9HWkJjQ1dzdmVJWS1MT1Z4aEE0SVpBWC15ek1IdlNySXlONE5zLVRHNkNoMUFNcXZrTVRzcXg3V1F0azdBMnEtZkJYUktnTXczQi1mdDFJd0lfU1A4aWw4MkZEM1VzNVJYeG1MMnR4dVQ5bTZNbEtoeURwdWNhVzAwQ0drS3JoWnNjRTlDYktpWWVqNVItWVF2azhZemFxZw?oc=5",
-        "published": "Fri, 04 Dec 2026 03:58:00 GMT",
-        "published_iso": "2026-12-04T03:58:00Z",
-        "age": "4h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 08:53 UTC"
-      },
-      {
-        "title": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions in Early Trading",
-        "source": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0o5blRzYTRRRWp2LWRCXzRxdEhWVEVoVFNIX1NocUwtUkJiWFJRT2Rwc21BV2lQb2xUWXFYSDkwUmFyWmcxb3lZcFRjZVJRN3Y3aDZldm9QTUFhc3VSUTNnOHZUUDZCMmlsSzZ6TndRNWpTWE1MaThlVkRMVldnVWxMaTFkeDFnN2hmRXo5czVEdnBjMXc?oc=5",
-        "published": "Fri, 04 Dec 2026 04:10:22 GMT",
-        "published_iso": "2026-12-04T04:10:22Z",
-        "age": "14h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 18:50 UTC"
-      },
-      {
-        "title": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions at the Opening Bell",
-        "source": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0o5blRzYTRRRWp2LWRCXzRxdEhWVEVoVFNIX1NocUwtUkJiWFJRT2Rwc21BV2lQb2xUWXFYSDkwUmFyWmcxb3lZcFRjZVJRN3Y3aDZldm9QTUFhc3VSUTNnOHZUUDZCMmlsSzZ6TndRNWpTWE1MaThlVkRMVldnVWxMaTFkeDFnN2hmRXo5czVEdnBjMXc?oc=5",
-        "published": "Fri, 04 Dec 2026 04:10:22 GMT",
-        "published_iso": "2026-12-04T04:10:22Z",
-        "age": "4h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 08:53 UTC"
-      },
-      {
-        "title": "Stock markets inch higher in early trade ahead of RBI monetary policy decision",
-        "source": "The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaEhwaDkwRlFBQnAxRUJ5V2QzTHlOMkNOU1R3NjExbzJMNjNDUmlEUGFKSXMyOTAzc1B4WjB4T1R4NXdhZkU3NGVKeEYyandkZ1U5YWFIbGVYWFZtZnNQTWlqUk9YVkFkWGxtVWlvdmEtLXI5aE0za3otblZYSmtSb3RuTVhvTURNZ1E4dWtSX3BzZnBWR0JxaXJaTjQ3cko0b3J2OVVscEsxcVFNMGZHTW5Xalg2b1NNSTZfeXRzdGVJN3dxZU9lbXVoTjHSAdoBQVVfeXFMT1RsRmNUNVhZU1Y1WVoxOUFQUk1xclhid05iLWhtZE9UdmEzQkhkLXdyZS1nTTJoS3ZTR2F6SVM0dWNWSUZQT0FmY1J5el84bFRkQkdNc0tXRVNPMU1vcjlnVlRZQWlubDdzT1VtcGNnUnpfdl9FRjhFWE5oRGs5U0Znb1V5cXBRSGo3OG5HUlA2S1EwS3hta25PZUx4aDN4RFVfSEZVMHE3ZWpsczB4SDZHaEJvbXUyYy1yUjNYLTZXVGJYYmpTT0ZVZFZFNHBMTTV3ek0zcjB2Y0E?oc=5",
-        "published": "Fri, 04 Dec 2026 04:25:48 GMT",
-        "published_iso": "2026-12-04T04:25:48Z",
-        "age": "4h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 08:53 UTC"
-      },
-      {
-        "title": "Rupee Rises Ahead of RBI Policy; Dollar Firm, Crude Down",
-        "source": "Rediff MoneyWiz",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWlZXRnYyQWlqVHUtTHliRm5veE9yZ1RESTY0YWRjTXJzMVRRUmVfaWsxdEVaMndENDV3TVNUd0J4QkZiQzVSN18yb0hSdGs3Ym85NlR2UFQtTExJUGZtR29HOTAwSWV3bDYyTU1xczNLVUtFV3R6SHRRdE5wRnc1dUVFaExpQXEyMEFhTXJiSDFraEpIeXdSd21EOEFFTWgtZ1pZTXRWX1Zzd9IBrwFBVV95cUxNbW1UaTVYekE4RWFLYTFqV0tsZzJxV0tlOGFaMDdxNGRLWGM2eVJMRWQxd3NHZENrOG9BaXpDZWwzQlY2R3N2NGhuVE9qWUd0SlBnTHVEUk1OOTlLX1VpRW5xeEpnWEp6cUlGQU1BUTUzWUlmMFU0Y3FhUG4tS3JsS0JhZkp2YUhzZEhNb0VUaVFqclozN2VTZFZQbURuY1lwRTlCNjJWQWdjeHh6WkRN?oc=5",
-        "published": "Fri, 04 Dec 2026 04:26:27 GMT",
-        "published_iso": "2026-12-04T04:26:27Z",
-        "age": "4h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 08:53 UTC"
-      },
-      {
-        "title": "Rupee rises against dollar as markets await RBI's big rate decision",
-        "source": "The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX2VOaHBfTlgyal84SzZxOUVLV3lPODJsak5kSXF2bVdTZTJwYzZmdnY4TkJCdEUydk0tV2JxYTdBQVJfUldNcVVuTDRGUUU3Z1Z5eV9jNW5JVE9NVkNFWE92bGhrSng1eUVOVENVTm1EajR0MW1oSFZiUkFibk5OZURHVExYUWR2OS03N3VaSThQN2k5cGxzUHotWG1pMXFYRzA1OWhiYTV6RWdsUnMxYzNIcldLYUxoZkxHSndTRWkyNlNpcWpHTUpaM1daVWFvT2pHQVJnd3BxZWUyck5FNnR2SG1sTDTSAewBQVVfeXFMTVg0QmtIMzg2NmVwb1d4UmJhc1NOWTNsYVJkSzRKUXRXeXZ5M0VYMnRWZ0MzVDNUM0xnc09tQURqY1FteDdJck9LWjlBUV82VEdRNThmUmZWdjl4VFdXMnp3VjdwSG55bl9JZkxpZmlHNWhjdHpnMHhLMTFWU2c0Z0RULVBuMkFvUGV1WlBaSWVJY0JuQjRacVNyamZMLUVtT2lEYkUzY2FudVg0MlFIZG5FOFJrbHRxSDRCMWNZYXFxYUE5VXhmSkF0R3J1Y3RHbXIwLVpQTXJ0b1JUcFJ3ak8yRDBFTV9rZS05bWM?oc=5",
-        "published": "Fri, 04 Dec 2026 04:28:00 GMT",
-        "published_iso": "2026-12-04T04:28:00Z",
-        "age": "4h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 08:53 UTC"
-      },
-      {
-        "title": "Rupee climbs 13 paise to 92.84 against US dollar ahead of RBI policy",
-        "source": "Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdDkxX1hzMzFpdmU5ZHVxTkYtOEVESV95aW9SN1Q0eEdETjBzVjhjbEtXSl96MWVmYXhEMHVHdFBQc3RuZVlUYmtpQjE1YzJfX1NVbTFEMDNHOEtpUWllbXhTRWFLYUE3c3B0SVl2YmphNTE5NW5CM2tDQmdwY0xQb3JsWTlkaExTVGJYS2VudGNPaTV2VTZod1FOekxlR0Z6M1BLdHlZV09nVzFfd1p4WkY5MTduMWlvc2NOWXZKMi1idnEybmdEYVJMNjMwcEFD0gHWAUFVX3lxTE4zWGY4ZUFwRWFHWFJ3LWRmazVMeDBTbldxTERUVms0NkhiZXpGZ0U2T19yc2RsZ0xxUXRQeEw0bDc3THdLdUd2VjVMWXZfeExaT1ZRb3JWZGlwcnRRSlIta3Z5c2NVS2ZENTlCV1RHNE5FWERZT19zSWtoN1BVcFMwU3BvLV9FSEQxQ0JrT3dfczJtcHNnOHNReHlYREhLTUR2Qk92WEpjeVpCMnQzdDRCcFRjYld0OFctOXotLUNOQ0xTZHhiV3l5SDhKLTFGVXlTR0JtR1E?oc=5",
-        "published": "Fri, 04 Dec 2026 04:30:03 GMT",
-        "published_iso": "2026-12-04T04:30:03Z",
-        "age": "14h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 18:50 UTC"
-      },
-      {
-        "title": "RBI Monetary Policy: Repo Rate Hiked By 50 BPS To 6%; Loan EMIs Likely To Rise",
-        "source": "Times Now",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSmotQjdZb2RwOF9PTjdFWFc3Y3VJMmlfWDAwY3VEOVFPSDNodlRWSzdlSUQxWndKcUdhTkN3RlNXWC1VUVBwSGJYMFh5eEM1UWNTV2o3VEIzNWpyUDZCREpHbVloN3ZkV01CSTNKTWJLalhpTWRQSzdZcUJyWTFYbFRKcnptVGRzaktfR2NTSTQ1UVpLaGdSemIxeW5yWjZwSU01Tk9JTHZwOERVWWRnYzA5SlhIZ19vdDNLbmZjNV9Dc0pWWWNiWHhROXlXcHhxQ3JKdUpONWfSAd4BQVVfeXFMUFl4Tlo5RjFPaTlPYUFZQmFUd043cUw0aURBRGg2TlVvX1pNc0dobnl1V25OeElYT2U5QW8xUzNScmhQS3hOZFFGWGZxOXoyS2xvNGUxeEdKeXRpVHdhc2ljdEdxcjV1VHNwSl9fblFDbGhqTkRjSlZhNDZkQlROMXRSNVRQQjBDU1ptNnhhcUdvLXh3WV9NYlpjbzQ0bTh6T3hYNkFNY21tS1doU1g2TkVrQ1lWM1pxVHBveHRDOWlOWDlmU1NWVEpSUTI3dml4dkd0T19SV0pnc0kwaDhn?oc=5",
-        "published": "Fri, 04 Dec 2026 04:33:55 GMT",
-        "published_iso": "2026-12-04T04:33:55Z",
-        "age": "14h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 18:50 UTC"
-      },
-      {
-        "title": "RBI MPC Meeting 2026: Growth stays strong, inflation bites as repo rate rises 50 bps to 6%; key takeaways",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMnhEaE1VQ2EwXzkteWhvX2UxQTJKYWJCNTJkTy11YTBfWkdfbW1ZbVNFdUR4emhWdHBlT3YteUZkUXktWThjS05tckZvNUIzbFQyQWNWbnJRVXNJbFphMFpMTWxKRFE3dVRtZElVMjFtQlFuZ3hlc3RSZVNNN0xGZkE1Ry12MmRraE1tdExmbjdsTWpCZTdzM2ZvSXNRNjlwbm8yMGhnWGQ3S2pOT2ZMQ2pkOU1hZjN5anlYZjJNOW9lMnh5R05GZ1J5TmhsSkFNbWlrLURvbUFPZ2pnWjhGbng1TzQ0QWJz0gHuAUFVX3lxTE5Yazl5QlpSTmZWU3FhSV9uRzl0aTdtLW5aRmVaRGNiN2tGX3hVQ1o1Ym02VXNCM1ZlRHdGZjNoX01HUFlYSXZwd2lBVUdaZXBrME1NQk5uTldYZF9TUnRIc05XQ3NvVnlPUFNlRjlmbUJSUG92dlNMU3l4NGxrU1ZZVnVmZjBVVnRLYTVYZWk4em9EeG1wZ2U0b2k4S1pKcEhPY3l1U1FwZ1lHVjRTNkxhdEtBd0Y2RGcwdHcwdUxhLThhaFNyY3NXcGRPZ19XQ1pkNWlsV3FBQnBXbzJNNzRnZTV6RkItSW1oandzRkE?oc=5",
-        "published": "Fri, 04 Dec 2026 04:34:07 GMT",
-        "published_iso": "2026-12-04T04:34:07Z",
-        "age": "14h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 18:50 UTC"
-      },
-      {
-        "title": "RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance",
-        "source": "Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGZVcm5xdzdmOW5DOE1vWHNueGNpNldHT0xKOEtQRHhPVXlVWGF1UHAtM1lZZWJKYTBCcGJvazhhTFBZblB3cHMwMDFVZHV0NHpvYUhsVWlvcjZScUJvT0RXVEI5U1BvbHFfbG8wQ01OYm53UnA3ZkNVbU5McXRXWllNNXlEX3p0NEJ0TUptalg3MnpOWUI3bG1GTEZvaFpwUW44N3dJRTNPS3JGamItYTQtU2QtcmJxVnpyN3NqdTB1anhPV1FzTjBFZlRNNzZ5VWdLT2FlNNIB3AFBVV95cUxNUEc5Wnd1RGpmU1NIOUktNG52UUJDVzVtZk05RjJVVWppWmduNEh6akd2RTFBU3N2WVZZQUJxUU41dTBWeUMyS3FRWkJEWXJfaEdHNXZTNmFqUTdqVU0wdWJfWEdRbm4yeHhiaEZmWFBwUElxZW5kZThGdzZIWHh3djlJODd6c2tEYUhCTVgwTFI3dDdHemtsbmFtV2I3T0xLMGE1YnRmUllmMnkteGZGWmZLcHhIX1RLaGlFaWUxVHBqdEVYQmR2ZWJNdUhtS1VOSVJrbk5fZG1KSXNj?oc=5",
-        "published": "Fri, 04 Dec 2026 04:34:15 GMT",
-        "published_iso": "2026-12-04T04:34:15Z",
-        "age": "14h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 18:50 UTC"
-      },
-      {
-        "title": "RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise",
-        "source": "NDTV",
-        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOY2JYd2M4WllSMlQwV2dTZTVjSTZDTEtpQ1g1NDRPOGR2bXlRN2RZSVB0SlhtdGlJZ1kzZURrNVE1dHdBSndlV0xuSVZzdDhjRUp0Q2pVQnhMU0FEc25Dd1ZZSktIakwwZk00S0c3dlp3U2wtRGgtUlZ4cDEtNjFnR0ZmaUExaVZHM0pNVVo2NV80WkEzaWlmU2dpLXQwMFA0eGMzOEpOUURoOGljWG5JeUhtXzhpNC1Bd3otXzJaWmhxb2lPSmI2T3F1c05Wd2dRc1g0ZTNwQXJmX1BiM193bXhTcDBqWWlKUlBnRFBCTEVMaVUtT1dsOThiNU1LanhsWnBxa1FlMk56aExrN0IzVEtpSjFCSDFKYmVz0gGjAkFVX3lxTFBRbWxYV2FadUVDQ2xpWmdVZWVTeGFhVzdOai1ESFNnaHlsZWVxVjR3TVZHU190NXFrM3JNWWxkbmwzeHpSallWMmRnNXR1aVdlYUlhWnFFQVJ4ZWZTM29QUURtdHFDRFc4QmxOTHBDYTg2MVk5ek5wdjlfU0s2bWw4T2VEdTNtSndfX3pmb29IUWwxdHNQd25lQTMzQXpjbXRQNnpBWnVLeDNZQ3lNZS11c1BoQjMxNzBtX0txUUxfYzlRYzl0NTJqNzQwMjZhR09sMm10MG44NHVySlFDOTFWbGp6OG9PX3FKQkhzSUhlNWZmeTNQdzRFUUtOYXpHeV9nU2dnaEQ1eDd2LTNzQW1mMTdIS3lXMlpuSXBKUG5QUEwzMA?oc=5",
-        "published": "Fri, 04 Dec 2026 04:34:45 GMT",
-        "published_iso": "2026-12-04T04:34:45Z",
-        "age": "14h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-04 18:50 UTC"
-      },
-      {
-        "title": "Good days for FD investors are back: High rate cycle likely to continue as RBI increases repo rate; how de",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPX1JGM05jM3ZXckJEdXBCM3pyenFqNF82d1ZPV3RscDFEUXhMVzM4eThYR2xmaWNWQTRscUlGcUVWUE4wS295RDdYckMzWHlza1BUbXVJRWdSakJNOS1sNGxnMHJoOUVLR1BQU1N5eWdOQlJfTEJONjlNSGZLNTdJeGMwckFmclkwU0J2aGY1YW1EMzVMc2VYdDM1bnY4UDE5RnVKMEZsbUlQWWhiT3lZUUU0YlpNUnE2OGNsSXdscUNmV1UzczRGd21ZZG5sV2x4b2VMb1k5cVFQM3JtLTVkSi1hSUYzZ29zVHlWcndCWHhFWnpzdWVZaWZ0Z1FMWElkc2VfbmZKcldPWFRHSXAtaHpwMV96YldhNXQzMi1EOUVjQdIBpwJBVV95cUxQd1NhelFmcFJTY0xvWjAyNGNJRVBOT3U0ZWU4VW5GdnhZSWdqZ2N3NXV0eUZBM0otNjkxd3FQaThmTWVLUzNtcVVnVmcteUZxZkUtMVJxU1IydDMwVHl3YmRFMDFYUjgxaThzQTZSbFpORlltR21pdmdLNVMwMmhIWjFkWnRwa0RqMXNQc0tQUTFzVWhrcVprZ0xjaFFyY2NTUUNyOFJaaW5jT0lXVkNEM3IzLTJHWEhYTG5teFJKQzdDV3VwM2o1VElfUUc5dFAtMm5meFZpa1lYeXNsZzZLa3pfSFlPTlVWdGZyN3dCQTRTSTNjajUzUm8zT09LZWdnZWpUQzh1ZHRTU1ZMQ0hWQzc2UHlBcjhBZ1NESnNleUJtZ2stNkdB?oc=5",
-        "published": "Fri, 04 Dec 2026 04:35:18 GMT",
-        "published_iso": "2026-12-04T04:35:18Z",
-        "age": "21h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-05 02:20 UTC"
-      },
-      {
-        "title": "Rupee rises 13 paise to 92.84 against US dollar ahead of RBI policy",
-        "source": "The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdEdidFVJMGdtNEZtZWVuZVp4ak5ILUxwU1lnd0RfU0FHZmlHYXVUYXpvOXVkYjZVaVN5QzNSeUxzOUMxLVhjTXdYYnVlS0NsOE1oaGd4eTYxdDlZTVE4VnJIa3A1YzFrMkt6LTYxSWl4em5EcGJTVHljTXByV21aMmVtY2pPSWp5WExIUmctWDhLa0NNNHNQQXdBcE93ekN6dER3alYwRFkybTN1cTRvU1l6MGhfUm5vdDZ4OWlHclVkc3pFTFgzUGhIdHZlSXFr0gHeAUFVX3lxTFB5WmFVZzdhTGVsbEF0RlBlTlA5R1RaeWQtdktEMlowNkFacW9Ta01ubHhDek5FU2M1c1JuLThsWkdmemp2S0hYVVBLWGR0OHNhTnJQX2NrUlA2MkdRczRldGJVRHA0Y29zWTJWZUs3WXNNbkdESUE2TnZIX3R0OER0NnhyX0ZKcHBHOHdHbldGbUg0d243OWROVElHbGt1eFltSHo5NElCY1M3SUlYdjlYNE1Qby1VQkpMSGN1MjZYVFozVHU4OU5qMndoRlRHRWEyZ0dia0hwcGhqX0xfUQ?oc=5",
-        "published": "Fri, 04 Dec 2026 04:42:41 GMT",
-        "published_iso": "2026-12-04T04:42:41Z",
-        "age": "21h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-05 02:20 UTC"
-      },
-      {
-        "title": "Nifty tops 25,500 to hit 9-month high; banking stocks lead the rally",
-        "source": "The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNczZROVhBNUdrSUFLYlVwWWdSdi1Ya1BiVjA2cUNRMUlMNkktZHBaZGExVXRsbmd4V09OVmhIcjVRN0JoWVhnclFncVpmY1RwRHNzNVo5Nk45NE01VzZHbVlaaGFkTXRyWDJ4enpMcGE2WEh5SXFTbzBJSTdqWFdZYWl4dXA5X1dyNjNnUXZXRTVzOFhGYVlNOUlBNjVsNGNubGNPVFR6aDV3WkQtLXRqYzlmMVNfNmZGN0lBZkhhY9IBzAFBVV95cUxNMkRKNjc0N2hsZ0hQR2l5RHh3UGQ0OEV2UzU5VGg0UWFjRXBOeEZDYU4yUHlJSzlaNkhXTTNHZGlOSFRWRlJTejJ0V0lRcC1JdnIzai13LXpyWDlVazB6a05CUGk4bnJxMmdQajVzRjM2d2xhWm1VMkVSSWJKeDVnNHUyQmlPWnRNWEFZdDZpcUNKODVWNHg0cnBBbGRkVXFZMHB2a2EtUkowVXFSdHFPZlgyQkZGbXJSelYteDVwUTIyUV8wdGVrSUkxZEM?oc=5",
-        "published": "Sat, 05 Dec 2026 03:20:25 GMT",
-        "published_iso": "2026-12-05T03:20:25Z",
-        "age": "18h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-05 21:47 UTC"
-      },
-      {
-        "title": "Gold price over \u20b91.30 lakh: How RBI's interest rate hike impacts gold cost; check other factors affecting precious metal",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSGdGZS1LRmx1eUNQRFJ0cllaYXZ0VEc0dWc1M2t0akplOGpBX0xtR3h2cXM3YmZZcy1Sd0xYSlVldVNLN1JLN29FcjFnWTFLV3FZNHNiNWM5T3lWZUo0NWRUMEJiUFkxUWJ2LW51ZGtkOWY4VEk3UlJYS2hHTms0dXhWb21OX3JteHZ4Y2VZaVNSa2FGdkk3LVlVdG55dDJCVkxxZG1sdzZoLWp2RUdLeHQydWVmQVpGQkZpTXdTU3Y2aHNMalVEckVJOHBNajFldFppVDhtZ2RtdHdOVk1NSnpfV0R2V1NiLUFlcnpGa2p5ZXhBQUZtcVo4ckxhWm5Z0gGGAkFVX3lxTE9PY19sbjVEZGZDOFpPU182NnJvTmtHak1qM1h3a1ZfQVhuTG1udWc1ZUVuODlYbU5Caldqdk5ieDdmeWJHVmxaSmJsOWhZR04wYUFfekZCVkRfWTI4R0RPaXlhZkR0amdUOEFfTUZINXYzal9Pbm5QMVZlR2lyU0I0SUNNV2ZNWXctQ3dwSko3MmhmZjVKOVVtTENKTkJZODVHck9yTWtDMDlhNGtHdVYyOWdqMkgxWklaN094aGNRQ2tTdnMyZEY4eF9aQWM2eGVBYUJlTjhaS1dzaGZOMUpWZlljelFvcjFuNVRhamlRbmlOb3dLWkhWa3RULXdLQjFzQnQ5UHc?oc=5",
-        "published": "Sat, 05 Dec 2026 06:45:43 GMT",
-        "published_iso": "2026-12-05T06:45:43Z",
-        "age": "15h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-05 21:47 UTC"
-      },
-      {
-        "title": "BSE Share Price - Live NSE: BSE Stock Price & Chart",
-        "source": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pTnN6TVlhQ29TZ05VSFcxRWpEeUY5TWpBNUhXTm1OYldOWGZqOUNlOWdpSDhJMFdISmdPQjcyV1FIalhzdHRYSzhMZGpVZDlGb3RjSVJPRDg3Tnhadm5r?oc=5",
-        "published": "Sat, 05 Dec 2026 07:14:10 GMT",
-        "published_iso": "2026-12-05T07:14:10Z",
-        "age": "19h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-06 03:04 UTC"
-      },
-      {
-        "title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
-        "source": "The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVRBQTBFd2VVZzJ3NjZBTEtQb0dXb01aRWhnVkt1bkpod3hxQmktamxCNl9qam82TUItRDBKcjVnMWJwRDlDVEk0cTBiZlZ2cWREWTZoMWhNSU82ZUx3ZjF4cTJnd2V0Sm1BUGdDaW9pSDF4VmxuTkNrQ280UzZNU1A0Y25abFUzSEFlOGRJUzg1RV9rRm5ZczJSTlVneldiTlg5ZEpLd1VpTDRTeGZyUUJVSGlIckVGMUd5RUxUbkI5blRFVTRpdkFWSDlwTjhLZmw2dzNfNW0wNkhsaFYyamZBblh3aHPSAe4BQVVfeXFMUGg0cDNWalgwQkdGYzRaNkpsRENhTlc3NElpN2d0RkZwUkhUeWdzVE1hVnQyakM4MEE2TDRFOWxaWTFVWUxoOEVhOWFoYno0OFcwWnFiNTMyZVRtWGVfb1BWSy1yNzdTaGltU1IxNW1GNmJkblljRTZWeUNoY2VjTDlPLVJHSWFRdlJaUm5JeVJrbEx6OTRxaXdQMHRiTG5DMmJIdF84QVVfSVlab1dlOEFzRURLWmY5RlVyaGNDc1pwSEYtSk1FcEhZZzRLa25ldDc5c3FfXzBwMllzRng2ZXVuMFNCem1Qdi1wUmwwZw?oc=5",
-        "published": "Sat, 05 Dec 2026 07:27:19 GMT",
-        "published_iso": "2026-12-05T07:27:19Z",
-        "age": "14h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-05 21:47 UTC"
-      },
-      {
-        "title": "RBI Monetary Policy Review December 2026",
-        "source": "Drishti IAS",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1lYS3p6bndtOVRrWG1wZmR3eTV2V0UyMlJZcDZfTE5STXhFOVY3UkRPS1JvdWlNdTNpQ3Q0c01fQTFyT3lzUFJiYngxVllldE52LVI0TE5MTGRLdU5Xal9yeFRpZzF5dlVwMlVub3FfbzFrdVY4bDAxdEZNRkhSMTJMOTZpV2hGYUR2UWRaNndEQ0padzFYd0xQZjBHX2FXOGZF?oc=5",
-        "published": "Sat, 05 Dec 2026 08:38:20 GMT",
-        "published_iso": "2026-12-05T08:38:20Z",
-        "age": "13h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-05 21:47 UTC"
-      },
-      {
-        "title": "Sensex, Nifty end volatile week with modest gains as profit-booking caps rally",
-        "source": "ANI News",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2tPRy1jb3VRVlFmTzJnVHpaMG5FY1psbVZ5MjNmNjlPZ2t0bk1SSWZYLUhNYjdZY2RwRXJLTFVCQXp6R2d1R2I2S0ZQNC0yTVotZ3pYbmlqQVhaUjBKNTltOUYyZ3RtRnNaVUtFeTk3anU5MUktaWxaNklGa3otN215UTY5alFuOC1PRnFzNmJ4dy1GMzBta1UzOHc1MEVnOTUtMmN6bHF1VEZ6WFB6SkQ0TDhvYTBBREhnWjlTZTFjM2ZWY0JJ?oc=5",
-        "published": "Sat, 05 Dec 2026 09:21:00 GMT",
-        "published_iso": "2026-12-05T09:21:00Z",
-        "age": "12h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-05 21:47 UTC"
-      },
-      {
-        "title": "FII DII Data: FIIs Net Sell \u20b91,552 Crore in Two Days; 6-Week Buying Streak Holds",
-        "source": "NiftyTrader",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVm5ZNGlfRUJRaXZ1Q1M2Mng3RV8yODFBQW84N1pkbG96bkU1UlNJT09lMVVGUFhfbFBGb08xMzE3czZsWWdTWXpLSVFFdGduOTZiX1Y2T3ZadlFneWVZUzdJcERvQk5rTVA3STkzZ3VTZ3NaMDItM3REdzlJVEMwekk4dFc?oc=5",
-        "published": "Sat, 05 Dec 2026 09:33:47 GMT",
-        "published_iso": "2026-12-05T09:33:47Z",
-        "age": "12h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-05 21:47 UTC"
-      },
-      {
-        "title": "NSE Nifty 50 closes December trading with modest gains",
-        "source": "Traders Union",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEJNMHE0ejRkeVVoSDFOMXdFT1M3WkEwa1h4RXY2dkFIaUZwV2VGdEZpTUcxakNvZ3VyMW82cEZyeW1GLTZ3dk5OYU1wcmhoc1hFU1dWM2dvV1VQQjk5a2xPZlY2Y2ZKclZpbHFVeVkxM252ZG5WaGxBV3NJeXRkVk1IZjlXUFU?oc=5",
-        "published": "Sat, 05 Dec 2026 18:22:37 GMT",
-        "published_iso": "2026-12-05T18:22:37Z",
-        "age": "3h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-05 21:47 UTC"
-      },
-      {
-        "title": "US Fed Decision, Oil, FIIs to Drive Indian Markets This Week",
-        "source": "Rediff MoneyWiz",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW9jOXJmNVhMWUNaRzhtZFhxTDNOdV8tMzlrekZNSWpQekx4Mm9oZ1Vkck0xVFM4U3Y5a1llWkM4dmpPdFJ1Y1J2NTlkSWQ4SjZoNmxMWXFjeGctV3RYd05uRUx3dlBsdUhkZzZZMmhwQnRONFBPS2VEdEl2X3dzbWtwcUZGUjE0NGdUeF9WTGVPNWxIbUVpOEgyejBPbEkyVWdFUDV2SUV1bG9UN0tR0gG0AUFVX3lxTE44T2Nkd0licU5WLXBjRzNWc1N4MU1lUmtHVjk0MEZpdE4wSmdJd0k3RTB2VVVaSGZZSmgxemtCeTI1bWR4bE9XUkZtbGcyd01rYUh3VW5tWWJicHA4cXlRdzZFVVRxb1huS3Fxaml3eFRHZHF3NWFRVFV5MnFUQmYxLWZRSjZBNWFwWE1XZHNZLVhzTkxRZFpYb0NlUWVDN3lzb3lnYmxuX2JsVUc4bzJYbzdzMA?oc=5",
-        "published": "Sun, 06 Dec 2026 08:52:35 GMT",
-        "published_iso": "2026-12-06T08:52:35Z",
-        "age": "4h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-06 13:02 UTC"
-      },
-      {
-        "title": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-        "source": "The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPd3dHUnFTc2tFTGg5d1Y2ZjhUVEdZMklpYkJSVXlHUUVBUXBDdnRlWnhERERYVFJpb29fdUVwYVR2ck5Vb1JheFc1MWtxNWJoNmZEM2hueTZ6dU5lRk9LZXRjbU9rVV9yY0FDcDNVQzc4UWlUU3lLbmdrUXpPMGdKd0hwMjZiWXdkX0VaWVhabll4VWo1MVFhVXNwU2tuQVhmU3RfYjdHZVNKdTd5d0NXMDEwamI1WDZZaUdhcTRQUFZxSHR4ejFJNVlpYm1oMlRsMTZuZFdVNDBzdG56X0NCUUVkM3FIWGhWOEFLSVJHWGZRdDN2MmxLdEVpbXBfS1AtSEJ5dnczcXBLX0d3SDNvcWhWaWI0SkXSAZwCQVVfeXFMTWJsaEk2Tjk2eElvLVlDbVNhTUhnVURIQmx5LTdqelJJSlVQVjRwN056U1hGUURSYlRlOV9oc1djRGw2b1psSC12eUhMRVdlQi1KSG5hZTdXOHJ3N0p3SjZKeENTRW5tVDd3d2ZlNVVKcjZGUXl6RDFXY0JFbklmN25ONURabC1MaVBEaXdLUHpSdTNWbDdZYVMtS25QOVRORjlIYk9LTkl1MzBZMzZvVVQzWGlZQXU4ZWhFZnMxaWZXcUpwN0JqbkJWMWszSmY1aUJCWnZQOHZuU1Frb2VhS1VuUlEtUGRTSlEtbzlHQjZGTVBneVBlMnUwSHZIYVJ4MTlvRVhHQ2xIQnNHVEhUQ0pkSjV5ZlpFbUppQ0o?oc=5",
-        "published": "Sun, 06 Dec 2026 09:43:00 GMT",
-        "published_iso": "2026-12-06T09:43:00Z",
-        "age": "11h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-06 21:40 UTC"
-      },
-      {
-        "title": "Stock Market Cues This Week: Fed Policy Decision, US Inflation Data, Crude Oil Prices Among Key Factors To Watch",
-        "source": "Outlook Money",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0pxYnZqVnEyQkswZEx6LUI1elB1djlxdUk2NnVkQkJsaS1HeWR0bE1QVHJ0M2h5c1Y4cmRXWmlwV0t4UEl2UUk1QkVDUThYVU9oa21NeDc0UmRYUHhtMTJaS1pGWVJPbTFsZ081R3BLZjVWTXNiZDI5emE5MjF0cWJIMG9LSzFVT2w2LS1iWTZ5aFl5MU92djJOM25EN1hYSW9mUC1xUFpGcHBG0gG6AUFVX3lxTFA2VWdJS0s3WmFPUkpGemc4WU1selRRYzBYa0hRZUhDc2tFbGVwc21MUGoybkdUNUlyY3hkRk92eEY5eEpBN0I3blpPNHRmbGE2Y0Eya3JtbDdNenZKUXdkUU43TU5UVENNaFhMUTlWN0ZyaHdqZ0s3TGFLY1hsRXI3QmVoR1JxNFdQb1hFSVpKcUVZZi1paGhteUNQY0J1bjdZRGQtQXFNRENLR181ak5BQlcyWTVSM0ZSUQ?oc=5",
-        "published": "Sun, 06 Dec 2026 11:03:09 GMT",
-        "published_iso": "2026-12-06T11:03:09Z",
-        "age": "16h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-07 03:08 UTC"
-      },
-      {
-        "title": "RBI Policy, US Fed Meeting, India CPI data among key triggers to drive stock market this week",
-        "source": "Eastern Mirror",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGtqc1ZhcXNscVhvTUhkcVdsWUxoM1pDVXRmUEpIUXcyX0ZDcXViaURWZ29Ob0FiTDBUZkIzczV5NWo4eXpvQVMzM253V0FLam85ejY4MGJnRnNfYVNfcGo1MWxHcHh4bG44dWp6VjlaSFFic2Rvd28ydC1fNTdESXhQclhUejFZbkU4Y3I5dkJ4TFZNUjNnUzdhREYtQVFhSDR5R1NiQ2g3X1gzUDl1ZGxPX21ocG1VY0txc0ppWmZlTE5hWnVzQg?oc=5",
-        "published": "Sun, 06 Dec 2026 11:56:40 GMT",
-        "published_iso": "2026-12-06T11:56:40Z",
-        "age": "1h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-06 13:02 UTC"
-      },
-      {
-        "title": "Global Market Outlook: Fed Rate Decision Set for Dec. 10 KST; U.S. Stock Futures Fall Across the Board",
-        "source": "SBS \ub274\uc2a4",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5peGpJQjl4aWpDSC1wT3o4YlUtWVFkY01kMHpNRFpLb0VRNG5FSXhEbWpCNWVzR0ZzNjI5cWtQRjdqNF9EYk1HY3ZYVzEzWk9UblZuQXJZQ1Yyek45QTY1NlM1aFlmMVlmZXZGaVRR0gFmQVVfeXFMTXoyYWxhQTQtck1nVzRodmt3di0wT2xhS3l0NUhLbmhIT3U1WWhyYzdMUXl4UUo0c3FrYWY5dFdJS1ZIYXhQekl2V2V6ZkVSd3lGaG0zclhMa1lrSm5rTEg0dWFXTmZn?oc=5",
-        "published": "Sun, 06 Dec 2026 22:47:43 GMT",
-        "published_iso": "2026-12-06T22:47:43Z",
-        "age": "4h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-07 03:08 UTC"
-      },
-      {
-        "title": "RBI policy, US Fed meeting, CPI data key triggers for market this week",
-        "source": "The Shillong Times",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWJjMEZIQU1TRGFQeXB6VHFDME9YbDJ0QXRSaGMtaEVGb2tyUERtX1dsc3ZhOTJjZTZGUlFwZnNXV1JVWDZxdFBJVXFxQWNGOGpqV241SlZDMkVmVWhObkZsN3dCOXliYWxPR3RENlRNZ2JmLWU2b1RXQ0FYdHdRbExvNGlFazRCMGdWc0IzNnU1VXc0aGN2T3UtX3BFcFJfOTNWRlp6UnMyX3d4anc?oc=5",
-        "published": "Mon, 07 Dec 2026 00:51:26 GMT",
-        "published_iso": "2026-12-07T00:51:26Z",
-        "age": "2h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-07 03:08 UTC"
-      },
-      {
-        "title": "Dollar Strength Holds as Federal Reserve Interest Rate Decision Nears",
-        "source": "Global Banking & Finance Review",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGZud2wzanNFelg2SFlVZEZJbTdCSUtRaHRHenQ0N3VuZ1lUNnNrbzVIQ0ZMWnZ3ZWNnMjN1aC1nQTA1V0JwRFV0MGlfbklOSWQzZVI1Nnphc1JhWnVQNzdIYjZYZlBpRkNaS2dzRUVjWFF4T01nU2M5U2JXV09PVkJ3?oc=5",
-        "published": "Mon, 07 Dec 2026 01:06:55 GMT",
-        "published_iso": "2026-12-07T01:06:55Z",
-        "age": "2h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-07 03:08 UTC"
-      },
-      {
-        "title": "Stock Market Today: All You Need To Know Going Into Trade On Dec 7",
-        "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aV0pSVTV5WU1xa0VQenJ4V3k4T1VuT18tRWVISTNCRU04UlRSZ0JrclRvcDEtbWliYU4wVHVXR2VDSk5JYjVBd0toUjJRckg5RFAw?oc=5",
-        "published": "Mon, 07 Dec 2026 01:11:17 GMT",
-        "published_iso": "2026-12-07T01:11:17Z",
-        "age": "1h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-07 03:08 UTC"
-      },
-      {
-        "title": "Global stocks turn cautious as AI fears grow; Fed rate decision and Nvidia filing in focus",
-        "source": "The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdEFwY3FuTEczSnU0eDUtOHlBTHBRRTBrTGJrMzJDcDAzblBqNm44cnBUVWZYcXhoMzN3TTNtaERHdTF4TG9xN3FsN0hUMkFBc3M3RnNRS0tyZ0c1ekU1TkY0aThyUUJkTk9OZUZKaEZ1N1MybE9YU2tHQkJVT0ZLZ2hqcTA2WVNmV2NTTXlqNFpTWkZsYmZnMVFFS3hKbU9oOVN3SDJDSlFZTkVPNGJ2N3hYWmVnckRGT1BDX3NMYl9Ibk1DbnpkeXU0dVJrQjJMMS1qWWwtNk9vWTNocXJkMldRUElxU3lJbmMxVlNDeUFzbDNFczdxalFvQ1NESkNMVWdPM3lvMF9oNEszTk9DVtIBlgJBVV95cUxNSEpzNF9OWEhlREdNOE9nejI5Sm1GcFg4VkVpX0RBNU85Tk5CN1pLV2VmTFBvcjhuQ0ZaOW9MVU9hRS1hZ3hwMTVRdnJHSEdEanhQVTBTZWxEbm5QTUFsUXhUWElEaHJqWTdKZlhjOGZPYkdFVHNvaGcwWE5TTkFkUmJjSEdPUnJad2ZyUHpDXzBhcVFKbTV3S3NCWGpYWm1JTl9JTE9vQTcyaXNaWTF3dmdVUXhMTnRhalV5MVQ0LWxqU2tPcV9ReDZHY0xYMngyeFV2elhKaXowUXdKY21tZ2ZaVkRPZlkxVElBYkpHb1RKYUxtc1N1bVlkaDNjRDM4dFVON1F3YVlsM2JYcl90SE1uQ00tZw?oc=5",
-        "published": "Mon, 07 Dec 2026 04:26:00 GMT",
-        "published_iso": "2026-12-07T04:26:00Z",
-        "age": "10h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-07 14:53 UTC"
-      },
-      {
-        "title": "Rupee rises 14 paise to 92.89 against US dollar during early trade",
-        "source": "Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVGo2ZUI1YTNVNnBKanlVN3I5NnFjM2VQa2RGQzZ4anUtQnVHeTVjWEdmaWY2aWp0YVd5UGg5alRaMTgwQmk0T2ZXN29VNS0xbGIxRHFPZldZV1lhb3BxUUdUOEFQdXpYYTI2Mkd2MWVnLTBoZFluSF80a1JiNDBfU2MtRVBWUnRnZS14V3FqQkVudHNJZWR1OWw0ekRRQjNZeWs4ZV91emlyOUdsSzFyWDlKMVNYel9PSERmcjJXay1oMDM5SzIyYjZPZjIzZmxoR1R30gHTAUFVX3lxTFBUajZlQjVhM1U2cEpqeVU3cjk2cWMzZVBrZEZDNnhqdS1CdUd5NWNYR2ZpZjZpanRhV3lQaDlqVFoxODBCaTRPZlc3b1U1LTFsYjFEcU9mV1lXWWFvcHFRR1Q4QVB1elhhMjYyR3YxZWctMGhkWW5IXzRrUmI0MF9TYy1FUFZSdGdlLXhXcWpCRW50c0llZHU5bDR6RFFCM1l5azhlX3V6aXI5R2xLMXJYOUoxU1h6X09IRGZyMldrLWgwMzlLMjJiNk9mMjNmbGhHVHc?oc=5",
-        "published": "Mon, 07 Dec 2026 04:27:22 GMT",
-        "published_iso": "2026-12-07T04:27:22Z",
-        "age": "10h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-07 14:53 UTC"
-      },
-      {
-        "title": "Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying",
-        "source": "Rediff MoneyWiz",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHBMTXhHMzlkV2xEREJ1a0dQRDl4dkpITE9VUXVwRV9CQzZ3ejBlM2ZzQVVzYXVwaTdnNkVVWXc0dEltMXRQZnF3d3lfNGpBeElwTjBIaDVlbXRhYUFMRkNHM2M4bGZueUpxdUxJcEJPR3d1em9Od3hQNU9OMXdlMVpRSnNoSS1aUjBQNFZIcXlsOUlXSWh4eUJ6QkVTaVUzdi1YdFNTRlNoUzDSAbABQVVfeXFMT3FDSkJ4WGVNWk1wazhOeDQyUm85Nmg1QjNWYkViUVhuNmhkVkRoUC0zSDNLaXNUcDY4MjJyUGt3aTBUdGVyV1pUSGNBY2hVemxpeXBTbmY3eC1HVGotZzVoZ2cwa2Y3VTNBVVkwaExkOUJGNzZwajVzUjFmN3dMbXZRMFUxX1c3eFo0OWdXUHlxUkpCNGptZE9UMXpoblNQX3hBLXF3QmdJMmVXSGVSM3Q?oc=5",
-        "published": "Mon, 07 Dec 2026 04:33:07 GMT",
-        "published_iso": "2026-12-07T04:33:07Z",
-        "age": "10h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-07 14:53 UTC"
-      },
-      {
-        "title": "Rupee rises to 92.89 against dollar as RBI's unexpected rate hike lifts market sentiment",
-        "source": "The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWW12ZW41R0NBTHBLd196QUowaVBoVWxzNGoyV2F0VmlFakgxdndNeXI1bXE3bzZDMWpjYXo0M3pXaG5RLVN4UV83OUtOeWpnX1ZhaTZwRXB2VTdlT3B3cDF2ODF6UlFBZEE3ZG55d0VKVUlNaGhjRk5OM1c0azdXbWFZUE40WF9BWjlVZjBRV05xcF92bG4xenR1alE0NURSMjVCTC1veUtxZ0RwTFpUVExLM2hjT2NTZmMzQXN4dDdwQm5TaTRvUm5INkxJTy1hdmxZTUJNdWtSOEwzUWVJd3pjNWlfMFFKNVZYWmlJYU1zUWhpd0d1Q0JvTjUxUUJKQW1z0gGIAkFVX3lxTE56VnZ5dWhKbFl5QlpqYVhPTnhwalVHc3UzbU5zN0M3M0lLZDdUYko1SWtBZ2JIYTI4d2o2ak80VjEyS2VZRXJ5d21PVzNnNXoxcE5sX01DSEp5Ukk4QnhBT0tPdWxseHRXd01rSkdxd2xSb2JGSE55WkhfdVZkbnluc1JpS2RjWlRqMUpJcFEyX213VHJHcFE3bndXOFg0SEdDQnhPR2tlSF9xQmhBZEZZNklpLVVzWjBIRTJqRXljSkdtMlJnS3pYVnNvRm40SHZPYlRnWmxDN2VEdzRTUnhmamlnWGt1MTNWZ210OGhlZjZIMjgzS0RLUDU3OGZHT2tYNEhTbm0wbw?oc=5",
-        "published": "Mon, 07 Dec 2026 04:42:00 GMT",
-        "published_iso": "2026-12-07T04:42:00Z",
-        "age": "10h ago",
-        "priority": 1,
-        "fetched_at": "2026-12-07 14:53 UTC"
-      },
       {
         "title": "Rupee rises 14 paise to 92.89 against US dollar in early trade",
         "source": "bfsi.economictimes.indiatimes.com",
@@ -869,6 +509,26 @@
         "fetched_at": "2026-12-11 17:51 UTC"
       },
       {
+        "title": "India shares higher at close of trade; Nifty 50 up 0.87%",
+        "source": "Investing.com India",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0NlNHNrSG01dmZYVkoyY1dJUzVQd3RMOXJFVjdLS1hYUTZrUzVmQm0zbzFGNUx6QmV5Mk1lMUpmOWc2cHlkWjRXbnpWaW4wb0p6YWk2LU0wRGZvME51LTRsQVoycG0yeTNyT2N4bjFMSFFwejNKeTZDWHZmT0RKYzNWOGJkZ0xyVHFPQTRwa1VvSEZfbFdVR2dPYjZBZGg4SVJVTlkyLXVQb19kM2c?oc=5",
+        "published": "Fri, 11 Dec 2026 10:33:08 GMT",
+        "published_iso": "2026-12-11T10:33:08Z",
+        "age": "22h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-12 09:15 UTC"
+      },
+      {
+        "title": "India stocks higher at close of trade; Nifty 50 up 0.87%",
+        "source": "Investing.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUMtUm92N042czNmaGVPWUhVdlJxbWc1MnFDUFAwVS1YY2paMXAtczlLRkFPenFEMGExVGROSmtmMEpYTXFhSGZ4MHRUeFAzSGdGNUM1bXJ6OWo2R0ZzT0JBMXFUS2c0WWFaWWw3N0xWTU5LY3gyTzhxWjdBSlRHWTF5Y3d5a0tkRTRaWlNUN19PTGg3Q0l3YlY1cXJGN2FDdVN1ZFNIMXNZV2pjREc0?oc=5",
+        "published": "Fri, 11 Dec 2026 10:34:08 GMT",
+        "published_iso": "2026-12-11T10:34:08Z",
+        "age": "22h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-12 09:15 UTC"
+      },
+      {
         "title": "Stock Market Today Live Updates: Sensex rises 765.42 points to settle at 84,605.19; Nifty above 25,920",
         "source": "The Times of India",
         "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPZG9uOWFrdmVzSjhQVWZTWVB6UnNjSjBqVHVKZnVkbWpKTC1Dbk9LanFwTXVSSHBBTm9CODJsNjRncmRYUVAtMkZ4WGYtdnhhVmNranFXYTF4VTFHUTJPVGgyb001ZXE0d2puX0M2QUdmdUlwMHpLQmI3cFVTMmNMQk1BbXU4dXd3aWZUV1NJSmYxWnNKZldxSnlFOGlnR3VlZ1dxMEFWbkxuWkxaYU9VdENERkhiMnpJUW9vbkNCVi1DWFZ1YkpiMWdscV8weWhGdVBqaG1zYWZqTU1LMjRNZXk2NFZLNmgxNGZHa3J0a2lIQmRVbkFLM19ZaGdodUhyYkc0LWNPbHJlX3ZpNHo0MnVhaWJUbVBGb21SVklQcG1DbHFCSGFSVjhoR1pwaDhOdnRRRDRB0gG7AkFVX3lxTFA0MVFha1ZiZk52dFJJSDlTZVl5ZE1kbS10ZUFjX1BTZ2Y5c18tUDlOaF9aaHJkZXcyTU94UEttdUNpZmkzU3lKVWJFT0s3RDluR0I1TGlfMXpycFJQa3pRVDFPX2otNkJSd0FQdlhwaTl3bDJCU0ZpMlllTllWZEhZMkJ5LVdOZVFrTngxQl9FYi1WdWdwSTNKRzdlc2QteHF3UFFGWURaUGRmVWhEMkRwbkFOX1FCaTVDU1YyakNBam1fcGVkMVJNQll6RHZUOFA5Y1RfRlp3U01WRHVESXlpSXpLemlEN2pxQk1Vck1kLWxPSjRqTkxFQWRRUWU0cGJqWGJkbnhSaGkwY3lmMll6UGZ6SlFQbGZUZ2VRU2hZd2Q4YnEyQ1VUYWxrQ2FhNzFxbG91aWxaOWsxYw?oc=5",
@@ -969,6 +629,346 @@
         "fetched_at": "2026-12-11 17:51 UTC"
       },
       {
+        "title": "As US Fed ends year with another rate cut, BoB Economist predict RBI to settle at 5% in CY26",
+        "source": "bfsi.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWFNrMnBQc0lzdk56WDNGWi1KNVY2eGZsdldIRFZfRnNkVnZETndGOTFtNmxoU0VLRDRnRHJ5Uk9aSU8xaTFmcmlWektEcHA2WERSZXRhUUY1eFM0VGxMREVtdzJhRjYzeUFIbDRuX1ZXdzlmSWJsOVNQanJRdm1yb00yaFJIeVpUb2VuZ242cEdGcktmbTE4SXl1d0N3N3I0NDhlMkVwemlPeVBxRVdtTXQ5X0J1XzlhZ2FNSkhWak5zLV9xTW0zTS1n0gHPAUFVX3lxTE42SF92a2g4eTVURmx4a2E3WnFVTm85cHBRaFp2QXdfUTRGLVNEY3hfLU9ZUE84ZUZYeUpsNTVaMHpwSGdPM1VUYllabTRrSnk1UXJhYVVpekFlVTJzbHgwUnBSV1QxLUpTbFlyYVhOelZNM0F3OW5UMng1ZjVMRFpWQmZPV0p6Z05keXBJZTFtbGpfajR2aHpvZHhQNkdXNkZOV0V1SU1VRThVS29OQjZDV2ZJMDU4ZzY0MUtNM2pnaDJ1VWkwTmk5eFpOaTFQOA?oc=5",
+        "published": "Fri, 11 Dec 2026 21:06:31 GMT",
+        "published_iso": "2026-12-11T21:06:31Z",
+        "age": "12h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-12 09:15 UTC"
+      },
+      {
+        "title": "Sugar Prices Close Higher Despite the Plunge in Crude Oil Prices",
+        "source": "Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOG11d2hiM015X1pTV2l2NTk2NkZaNi12NDRHblE1VGZnVG9kdlZsS3owODhXZVB6b29iNEF0WlFRdUw0dHBPQ2tKREE2eGxDeFJvTnF5TGxXVFpZczl5S0U2akh4aFFHN0ZvakROQzFuaWlKTVJBN2stOVExLUF2UWhSN29BS0VadEFGdG5LYlBNWms?oc=5",
+        "published": "Fri, 11 Dec 2026 22:01:00 GMT",
+        "published_iso": "2026-12-11T22:01:00Z",
+        "age": "11h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-12 09:15 UTC"
+      },
+      {
+        "title": "Moneycontrol Pro Weekender | The two risks reshaping global markets",
+        "source": "Moneycontrol.com",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnY4R0d6VjZnVTJjb25xMXNLOXVPZHZKQnEtQTByZVE2bmJyM251QS1ZNWJuUm5SVVVNeWQ2LUR1YnFCd1p4dTlubHdadWZjY3lmci1RNWFLZng5WHFZZnh5NFlqTjBrcjlMdEZpakttcy1ySGtobzUyZ0xrOElPOXVKZk5qVVpYUHZvdUlUN0RZNjhJRkNsRGF2UHdVcXg2S0ZrR2h4VnVBZ0U5ZmNlWGFzNWVreDJRNVNIVDlJSDlZQnNuWF9sMmVR0gHPAUFVX3lxTE9OSFdrSF81RXNiTk4yZGZVS3Y5WjJnNVU5eTFrQU1hMVpveERza3N3eVBpU1RUbk9LNV92bS1zbmlKTHNuVnhONzYzYU5BT0s2N0lkUWZwZnFSRGxQNFBzbjFvWXJxbUw2S1Etekdka05HalYzQ2ozc0lLeEdGVmRDcF94Z0hmYW81S0w5RjVWbHlDNG1hOFhRTVFGZWNnbjJRRlBOdGJqN2V5Z04wOEtwUDZsb3RXNThzbU9teXhVQ3RzcE9CNnpOVEhtdmxidw?oc=5",
+        "published": "Sat, 12 Dec 2026 04:30:14 GMT",
+        "published_iso": "2026-12-12T04:30:14Z",
+        "age": "4h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-12 09:15 UTC"
+      },
+      {
+        "title": "Fixed deposit interest rates December 2026: 7 banks hike FD rates after RBI's repo rate increase; full list",
+        "source": "Upstox",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYUp2ejZfakJnbXFEdnZrUnNFanluSWk5T3pJVGpiS2pjZ2hoQVBUbURlaHpPUWcxdVgxS01tcDlKZVM1eW03aFZoX245amlQTnczODc2QnEzdzNxRTBpQ1FmMnNKZG5uc3VkTmREbDFpWXZnYWtxTWNsOUVwNFZBX011MWhjMmFfbkdoSFVhRGZVekZBaGRNZmtNeWIyVDlLaFNMWkZoRW5uWGRYMktuRkxXczBuclJ0ZE1mVEhsem9YOEtranlick9VcWlqWGRzZllydmJQVXJvQTNqdU90MWhDdC11RzJtRHVjVmpFOEVyZGV4ODZIYmM5bE5JLTg2V2c?oc=5",
+        "published": "Sat, 12 Dec 2026 08:21:02 GMT",
+        "published_iso": "2026-12-12T08:21:02Z",
+        "age": "just now",
+        "priority": 1,
+        "fetched_at": "2026-12-12 09:15 UTC"
+      },
+      {
+        "title": "After sliding to nearly 97 against dollar, rupee could head towards 90 as RBI curbs, narrowing gap betwee",
+        "source": "The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPOFhwVVhRTC04RS10elNsVkdpU1luOTZxZnZXR3M5S2QxNFloUE5vRU9XOXpiRXp4ellyLUhiYnNwTmFJd2kzNC1qaS13Z0Q1SXZqZ3lUUlhQUnViV3JRaDFCUmpCN1VYeWFNZ2QxMFk2MEJoV3hSdnExdTZHb0tZaXpxRXJxc3pLeVp2N3Z0b1ByTnVYU2xhdmdtdm5kSmUxSzBmTWdPQTNyUGdlOGwxcEVDRURVS1ByU0YyQWw2WWhfaTBjSWhYM1l4WFVYUk9FaVlrT1FOeE5YdG1XU2ptYzBaakp0ak9rOXVuSWpnenp5b1hfZFY4TUhjVWJBODhyZlhHYUhseWRld3pERUhJQ09aRmdobzRHaHJ1YThFODdNV2lsTmtCZDJudEhnazhqcHBMdkppblpURlZ5ZmZKWVR0UnlsSDdrdjFNT3N5cVJRTEwyS0hnSWZnOXVFQ21ocl91eXFjbFlxbVhGSlNHbndNUEVzRk13LWlWZWVHaEhSU1U0Z3VUdHlRRmRzb0k0ZTlKdUk4eTRaX01tdmZZ0gGkA0FVX3lxTFBaVHNDVjNPYnE1cW94Q05QcUlMcmRDTlVPMkt6dWI0ekNTVmFXMi1ldHNBc0VyY3pIMk5ackg2SHZUNWVpNGo3Q1hvQVNxTDF4THdCWmNQajlnRHVGbkw3MmFXV0ozTmc5NjRqSlk5aWVWMkd2LTV1SHJBQ3hPZm0tWlRWT24wRGREcHhVY0dBMTVMS0RDVDE5NFdlU1RzTjV4ZExzNEhwSEVlT3RoTEVQVlpKbEE2OEgwVWZDTndReTNRUkpqOElFZ1hsdzVYWE1Ta3BtVmZ2U2hMT24xUmFVWW1ETktOOFVGX011OFhnaTBEN0FhWU9yb2tYWW9jWlNBUjNYZjVod2hyWFRSUVBHWFk1bG1RSXozNjdQdHNYVW9DbXJnQVpHOEVwU0tWdEUtQ3lvb25XclAwOXZjbXlTTk8zMnlnVGNfdUFSamU5Y0JJR3dWSjhPWWttRUVkT0dQSHhxVTM0NE9nTlN2d1dFcGlWZGRDdkVnbjc3dkUzdzNkVnBCOUZ3NjRoZl9QSUdleEdqZm1IQTlDZTYyRHQ2eHVwYw?oc=5",
+        "published": "Sat, 12 Dec 2026 08:24:00 GMT",
+        "published_iso": "2026-12-12T08:24:00Z",
+        "age": "just now",
+        "priority": 1,
+        "fetched_at": "2026-12-12 09:15 UTC"
+      },
+      {
+        "title": "'Fed Appears Riding A Tiger': SBI Research's Stark Warning, And Why India May Escape The Chaos",
+        "source": "NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNmYyMVdvdmlsdlFxc1dXc09EbWVPM2pVdTdTdmtiR1FoOHpsQXNHZFlRV1ZDNC1qWFFEcXlSNjdBbTAyTUdzbjl5SG5HWWV3NmFDMGFEcHhybTVPcmo3NG8wNk83MGRQNTQ4YS1YeXJjUnM2U3JQZ2hUU2M5ZGVWcm1VcXRIeWMzbzhDeEtudGdaY0ZhNXZSVm1tdWtxdmZHSGdnREVRb0ExNnhuQzJrVXZlc3pJbFgxWEpaVkRCQjZueGstNjlnMU03X3lEeGPSAdcBQVVfeXFMUDhNazg2dG5EN0pUZzJNdEUtUXdDMW1fY19YYjFHQk1XRjJZMzZwZ0dsVXFTck5vZVpaWWxLdmxoRXNqeGkyaGZldWpxNk5nSUtaZFVCbFFLZnVxYkNVTnExc2k4NHRUU2ViWmVvdU5XbGNMUmVKakhab2RxSHhmS1RzUk5RdkF2N3BPbzVPOUxTUkYzazZ6WGVmZzRhSDltMnRaTEFXdnBib0NTZTlNVUthWno3R0lmcXZ4S1R6OFpKY1hJM2EzX1dGRXd3RnBmNldLYmNjNEU?oc=5",
+        "published": "Sat, 12 Dec 2026 09:53:27 GMT",
+        "published_iso": "2026-12-12T09:53:27Z",
+        "age": "15h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-13 01:53 UTC"
+      },
+      {
+        "title": "No More RBI Rate Hikes This Financial Year? Here\u2019s What SBI Research Expects",
+        "source": "NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzRkcWhLbVpHdHlUbm95aVFfX05fS3pnd0VJemFMVFRaZ191MXRnVGZjN1MySnJ3ZE9hRlAtenhVb2pLUkdIblpTTVN3NlRHZUtINVhCN3k3bTMyX09oQ05uS3d0UWszSnlOOVdJZnRKZFVrb3VfemtBWDh5a3ZrTDJIMUM2VktYUl80UTBjMVVCakJibG1yX2xJOU1TSHBET0dVZ2w4Ym9NWmxENVgxSWNneGpGOXJvUWFZ0gHDAUFVX3lxTE5oXzg4VnN5YUdydkU0ckZrMGJ3dTdLdnNMeDY3LXhKa1VkTWRiOVlnUE1kUG9pSkk2UVdnZE05M0ZQLU00NmRnOEhkcVk3Mk5teEE4T1VDTnRNWXR5TUU1cGdLeWVYOThVeXFJNWs2bklsQ3RXVER2WllrOURUMkd1cWNSaHVoVFdjRS1HRk9yZk8tWk1KZFlSekhTc05xUi1MenNTakI0bjFTNWx4Z0NRT0JvRUNibVVBV0pRSmUya1NsVQ?oc=5",
+        "published": "Sat, 12 Dec 2026 14:21:47 GMT",
+        "published_iso": "2026-12-12T14:21:47Z",
+        "age": "11h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-13 01:53 UTC"
+      },
+      {
+        "title": "Why Fed rate uncertainty, AI investments and geopolitical tensions could rattle global markets in 2027",
+        "source": "Firstpost",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVjlJak5iUGs2U3dTZXd1dXozYWZ1ODc5U2x0MUVxamM2QkI1dlJxdW0zUzg2aGhmYkpCLXhMMWRza0MtcHRDT3A4WkVLbEV6TExCWjBkdHVRSzVoaXVlaHM1QjFldFpIbU0zYk1RR3JWOXcwaEhaMWZHZTNONkM3X1hrS1VRMzN5VlBEdEFKenctTlBJOHhFMXZjYnkxT0lWSUY1NDdrZEotUTRVb2liWWs3anQ3bXJjQ2NpMFFWcVprOEN1WjBPZmxLZnFFS0ZEaVZ0ckF2R3JLNEJXREdnQXE0aDfSAeoBQVVfeXFMTjl2V25wQ1dZRnE1dnlZTWhudVBjNkt6RjB5YWxMVmZGdThIR3pOcEVtcFdONzR3bnl0ckdRWGl6S25CWGxYdVFEakNoZmd3S2UyUTE1SmtDa2lxZmxoUDhVTVB0ZUJXMEtLNkNnZzFlYWszX0hXcjFGaHFIWlhNYkp3S3NHekk4Tng5djIzSGJ4cDVUemlfMFhRN0kwbEswSlNNZU1JMDB5SFpDVGJHbVhPcGZyTGlic3pGUG1pX3VLR2QwaEl3SmRqb1RHZjhmVTFPSmJIUGUtNU5xZ3ZYeC1qdWZRZ0JuNWlB?oc=5",
+        "published": "Sat, 12 Dec 2026 16:12:04 GMT",
+        "published_iso": "2026-12-12T16:12:04Z",
+        "age": "23h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-13 15:44 UTC"
+      },
+      {
+        "title": "RBI keeps repo rate unchanged at 5.25%; retains neutral stance amid global uncertainties",
+        "source": "DD News",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNExxbHBZVzRPZUp1S0xUYlBITlhGNUhrM3g3cEJoakJaSTFfZjY3dlY3ZGlpN283YVFXR21WcENFUWRaMzVTVmoza3NmS1ZJWVVvY3ViMEdLRFlBVmdYbXYyb1lqNjhZXzloZXkxaDFPb1QxUXQ5SXlYQWZ1RHNXdV9fcDh4UG1LWWx2aHlBbzlUa2FYUzZrbUJYbHU5WUw4T19CSE15blRYaUgwLW5MNzFn?oc=5",
+        "published": "Sat, 12 Dec 2026 18:38:24 GMT",
+        "published_iso": "2026-12-12T18:38:24Z",
+        "age": "7h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-13 01:53 UTC"
+      },
+      {
+        "title": "Dollar Fades As T-note Yields Drop on Oil Plunge",
+        "source": "Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkRBQjRZbXpNdHhoZ0ZWSGwzd2Y4MVJneHZFdThPWlMxLTdQZ0R6YmdDcDluQ0Iwd3B2VnlqbHJOczNOT3Bmd0NaekRXMG1LaGpkdVQzMVp1cXc1Z2MySFgzZGNEcWkzZzhsYkl5SVJHZkcyczhMbTV6dEc2V0cyWnR3?oc=5",
+        "published": "Sun, 13 Dec 2026 00:11:00 GMT",
+        "published_iso": "2026-12-13T00:11:00Z",
+        "age": "1h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-13 01:53 UTC"
+      },
+      {
+        "title": "Could a stock market fall help the Fed beat inflation? Wall Street divided",
+        "source": "The Financial Express",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSjNJQ2E4TlgwckhlMERjUTNQdGVqMVd2d1pjTjJObWVvQ1p5Sk0zWjNUcHZVbm1zMHRJQUJzcDN4eklqaDdOSTdPbjViVFFCQWtOSWxrczlyYUtvVGN1OWJFUzd6d2w1NTdabjFQWHJhUUNsT0d6di0tTUhVb01tRlFxRC1uMW5zWmt6VDdWaHlmYTJzSWFHdTZsY29mUWRLaVU2MWtzb0RidE1KRE0tWVluTjR6YlhCMzgyWmh5WkducWR6em02aDJMbkZVWk5uOWc00gHaAUFVX3lxTE1XdjZWZWtrZFFmRzZwaHoxNlRUb1MxNU1ZRXlSVGZseTNPTDQzTWk1QXY1MEQ2VHZ5aVRkd3l3R3dYOV9xMjJxaXZsYjFiQU5meGYySkNJeGJDa0tZaUtuYUpOQzJkLWpMdUxtWUdMaVFKNFJKY0JLVk5hNG0yOTRMV3Q2T2pRY1F2QUkxdE4wX1hDdlN3R1UtbXJzaVVlb0lYSy1iUnctd05FY3pvS3VUbGVYYkpEMERObUtUUUZCbFMyZnZIUUhueU9KU2tHc3BzQ1ctSWRUTXR3?oc=5",
+        "published": "Sun, 13 Dec 2026 07:55:09 GMT",
+        "published_iso": "2026-12-13T07:55:09Z",
+        "age": "7h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-13 15:44 UTC"
+      },
+      {
+        "title": "Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch",
+        "source": "Moneycontrol.com",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ09WcElHV1BSZWpzUFZObG9OaXdicDA0Vnk3bGpXTTNScXdLNnNqNHhtR21ZbkljZHJzTWtfUDloam5GSWdDQW9Sc1YwOHM2RzItTXhhcmYyOFdISHJQaTd6Z2ROelJkMms3OU1tOE5RVkFwLURzZlNpZDVEUUoyRndzaHY5SHBRWlVwZF9ldjR4b0dNb1ppb24tQW56WkZEVzczVXpsbThIRFNXV3pJWDVkeG5GZWR6ZHF6cHRVaERIVTE4STljV2tlWk1aaVJxVEVDVGdET01ncjFlZ1ZZak5Dc9IB6AFBVV95cUxPVHFFWlJkd195OFdBQ3pwNkJMM3kxOWE0aDlVRFdBZzh1ZlFXMWFJRUthREVEZThrODl0NGF3MkVPV3gtZmdneTYzdUF2bDJmbVhaZWpmQ21CclNVVm9kWEVpRkZxcjl3S2l6QWVZLUJDelc3b3hyZ1NORVlkWkxYTHdPT3FOUFBYbzQ0czdNQjF3QzRzUlVDcENtelI3Z1JUb2EyVEpHMkN3bC1XS1Jrc19TclJzZ05US2lRNU9EaGFiSWk2dFlFRjVIQ3FBWVVodk8zeHUzRWxDaC15OFFmbDRNbXk1OWt3?oc=5",
+        "published": "Sun, 13 Dec 2026 09:58:00 GMT",
+        "published_iso": "2026-12-13T09:58:00Z",
+        "age": "5h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-13 15:44 UTC"
+      },
+      {
+        "title": "India's $814 Billion Rebound Puts 12th Straight Annual Gain in Sight for Nifty 50",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14VHh0NEVDTjUxYVoyYk0zUVhnSDlMWFItdm16R3JBSU1ySzNHVGZVUnBoVVBVb0FxWnhSem9xNUVkTzkyZXRrVm0xYktQUHhqblhmYkdoRDZ3YjBGYXNuRkxLZUZFTTFIdFNoLWhRZHF0Q1RFeXc?oc=5",
+        "published": "Sun, 13 Dec 2026 14:05:00 GMT",
+        "published_iso": "2026-12-13T14:05:00Z",
+        "age": "1h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-13 15:44 UTC"
+      },
+      {
+        "title": "Consistent gainers: 9 Nifty stocks that have risen every year since 2022",
+        "source": "Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdkdmNlMzNkRjWHZ6ZXVoMk9Gb1pIT190RVlTY0YxM1FQVGszNHhYcHhwT1NXVzZNMFQ0b0QteF9HVjBRZXNLQUlFdkl3RnFYRUZ1MjY0MldGV1REXzJZdnkzWXBobjVIY19WcVJJa3o3MGxBZ05mNkZsUUpEc29xdEs4QUtHc1IxZzJMR1FRYVBlSUNEcWpLV1JKOVdyb2JMVTdISV9lUW56NUs0VVBPRTJEcDdGeklCTWVhSElta1R5VEVpNFhlYVc5VnVRby1GZGxZZw?oc=5",
+        "published": "Mon, 14 Dec 2026 01:50:39 GMT",
+        "published_iso": "2026-12-14T01:50:39Z",
+        "age": "4h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Pre-Market 14 December 2026: GIFT Nifty Points to a Positive Start As Investors Assess Crude Oil and Global AI Concerns",
+        "source": "Kotak Neo",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNa2ZKS3BZaVVhQVBJRnFUdGJnVmhzamNaTFJlbExISDZ0WkRGM2hRdkxxTndCbzAxRVJJTnM2UEFVdU9VTVc3VEloak9OWm11MzVybTBwZl82bmtBN3F6akxySFNfczdQdFplTC1Ub045THZwMW43X25STXZMdjlDRERqcVJ6SXRfcU9pemJCNnNQRTI1T0QyNVMwc2xFZ285bktYMjVtOTE2elVJdE9Bbzhfc05qZ3VMYThzcFlia3RJYTlyald1N2R4R0tqWXhhTFh0SkVqOG5uX1dfT2JRajFzOEd4Z1RvV3p0Q3FvRnR6TWs?oc=5",
+        "published": "Mon, 14 Dec 2026 02:38:40 GMT",
+        "published_iso": "2026-12-14T02:38:40Z",
+        "age": "3h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Oil to support rupee's underlying trend, dollar strength a headwind",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMlItUXRxRURFNngxRXI5M203a25SYzUxMUJ1a2FYLUNianZBVy1QZzktczltRTdfZWlVM1VPS09QX3prMmtWbzE5Y2NkY2txVU9GRGVXakh4cTdDVXcwUG9XaE5DUjVYdFBHdGljbWJzd2ZsNi1UdmpsQ3hrM1FPVEhsTGVGcjJ1Z1lpbmdnNEZ1eDVpYVdDclYya1Z0aVJFSmI2Mk9sQldIZG9v?oc=5",
+        "published": "Mon, 14 Dec 2026 03:17:39 GMT",
+        "published_iso": "2026-12-14T03:17:39Z",
+        "age": "2h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Rupee rises 30 paise to 92.21 against US dollar in early trade",
+        "source": "The New Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmNOeDQ3c04zTW5rY0xFektFRFpwdjlQUnI4YnNaSmZaN2cxNEV3cEJza0Ixd1c4Q0pMQXFySjdKdVVDQkluMldwTzRoWldPOE5ET3pRV2FkVzYxcDNJWlExekNjLVpZMVVQekZYVHJSejkzWXlfYmlVX0RYdXVab3AwNWlTLUxXeUo3b0ExUW5YZi1FTzd2dW1GWWx5OHJpSjdkak5CU1Z3UGR6akVDLWRZRTlDQdIBwwFBVV95cUxOOFQwRG4zNW9xVjNEckhhNzNvNnVqNG1xZmtaTW8tM2I5Qjg3cXhsQUZNVEJWenlWNURCU25hSC1yNkwzNlZnVEFEVkxwVEZOOS02WnZ0ekRBTVdWOVJ1aTJXM0M3dXRwNllGWEl0dk5ncUQ5TGx3WlJnME5PRzl0SnJCYW5iQ3M1Z3dDR25IQllVc0V3RnhOcndIYVpwMU0tZm5ZOVhYTWM5a3ZKUzZyZDl1WFgwWHBsanY5a1VXZGFrZDQ?oc=5",
+        "published": "Mon, 14 Dec 2026 04:24:41 GMT",
+        "published_iso": "2026-12-14T04:24:41Z",
+        "age": "1h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Rupee Jumps 30 Paise To 92.21 Against US Dollar In Early Trade As Crude Oil Prices Fall",
+        "source": "News18",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjBnZ2NKVWxPRU9fdjI2UW9TT2picGd2R1ZfOTJ4dGsxdFNVVVVoWnhzaTRVcGdoZDJCRVpWRmZWNTh1Zzk3N3VnN1o2NUpFT1lSdEVkeFg4Rl9tMXpzRkxjUS1HMnptYlAtNnFrWVdqdXhQY0dRZ2ZtTk1RWjJaYWdpcnNheS0tUEVnaE9LejdYMnJlbmdkd1VIVnpLRkZSd1BqQjVkdGNseEFHaWN4QmlJZGt3R2dBTUg5ck5iS0hUYkVua3dwLXpROW9oQ1dBaDBrTE1LOUQwQlNMRGfSAd4BQVVfeXFMUHIwZ2djSlVsT0VPX3YyNlFvU09qYnBndkdWXzkyeHRrMXRTVVVVaFp4c2k0VXBnaGQyQkVaVkZmVjU4dWc5Nzd1ZzdaNjVKRU9ZUnRFZHhYOEZfbTF6c0ZMY1EtRzJ6bWJQLTZxa1lXanV4UGNHUWdmbU5NUVoyWmFnaXJzYXktLVBFZ2hPS3o3WDJyZW5nZHdVSFZ6S0ZGUndQakI1ZHRjbHhBR2ljeEJpSWRrd0dnQU1IOXJOYktIVGJFbmt3cC16UTlvaENXQWgwa0xNSzlEMEJTTERn?oc=5",
+        "published": "Mon, 14 Dec 2026 04:28:18 GMT",
+        "published_iso": "2026-12-14T04:28:18Z",
+        "age": "1h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Sensex, Nifty Flat as Oil Prices Rise; Sun Pharma Gains",
+        "source": "HDFC Sky",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTI1MzkxSTM1X0hMUTFVTENOcVl0MDhHdmxKMlkwU2R0OWNXVEFya2FsQTBsLW9PQk5maEVydmd6SkhubUFEV01oTjRyYnU3WkQzaUhTUTFpalI1WWthYUI1cnlYdUJlN054dkRKb2FaVmdhQmlsTHJSMlZvZldfUmN0Y09sN1ZTa056UHNpa2ZNSjlNaEVQNHN6NlI0Z05rLVladElLVWVTX2c2VHN5aHNJdGMxOGkwbnF4aWRHZExKcXhiVWZpclFwOFI1UQ?oc=5",
+        "published": "Mon, 14 Dec 2026 04:52:18 GMT",
+        "published_iso": "2026-12-14T04:52:18Z",
+        "age": "1h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Rupee Grows 30 Paise to 92.21 Against US Dollar as Crude Oil Prices Ease",
+        "source": "APAC Media",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZjRFNnFfVUtGTXhXTG9zS3ZMNDA3VUFiejdTTFZSV2QzcU9pX2YyRVl5Vm9sdXlkbkZ2SUlObU9HcTloa1RwNVpuQ0NCaU5lQWgwRTBVcUdOR1AzRjZOczVOUVhPam5XRGhPeUU4bjNIdGYtb2F3V1hYU1U4cWxPUjVIVVRWZVVG?oc=5",
+        "published": "Mon, 14 Dec 2026 04:53:58 GMT",
+        "published_iso": "2026-12-14T04:53:58Z",
+        "age": "1h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Sensex, Nifty trade higher but pare opening gains; Sun Pharma, media stocks lead",
+        "source": "India Today",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1U2QXBCWDhtUE1MMkxaWW5wNDZRRjRXdWs3U19yd3VKaTNMVDJtbWU1X1dLd3BxdWh2c2pYV3QxMzdOMHdud1g0c09Sbl82Ujc5MENlaVlhVGNIdE1XRHg2dlc5Zjl5UXA4MDFVMlB0SW84SE1UWHprUXZoVVV1TGY2SGtLUm9BaTNKRTE4elZIWTZQMHllUV9obkIxd1A3QlB1VlZrNEFjWFVMNlppNW5JVlZQcFpRSFhGWHdGR0pGb0HSAcgBQVVfeXFMTnd0UFZjWDA1NDZXSWR0azQ3OVlpZFFzbEhncXBuR191Q04xSmRqNXFyUTh1Zkc0WGYxSTBNTi1VTE9XNHBsQ2g4dUNwNFl3UFlsTzdWbS1TeUtSU2JvRDhUVkxMMFFqbkRpU2VtNThSeEdhX2ZYYVQtSWhueWZPekI1OUQ4MG1Tek9TLWw3M0lTSnI1b1Z0bnNXN1pQLVJrQmY4aWxWZzJzRnM3S1U3NTU1SlpEVjlJSUJnSEZSbGdNYUpsdndNcmo?oc=5",
+        "published": "Mon, 14 Dec 2026 05:06:36 GMT",
+        "published_iso": "2026-12-14T05:06:36Z",
+        "age": "1h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "RBI vs US Fed: How independent is India's interest rate policy?",
+        "source": "Moneycontrol.com",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORWdnTmZiV19EVFY4ajZPN3VNWFFURWllOVM0VEp6dU9WdEdsZlVDM19uTVh5QnhTeXpWb1FOMUxDMTI1alFJdExpLW0xTlZLQmEwNk1HdXA2TEIwNjVVRGJ4UGsycE9nUU43TzJiS05udU9lYU9FUFlCaHhnODZQTEkyN3hBV2daaGFiU3A5N3lIQXRhNGFrcWlPTVVPYmhDdU5qbklHdmh5aUJkbV9YMDRNZlhZOGZwenhCclVfcVk4NkZtWXVYQlltZW1vOTlO0gHWAUFVX3lxTFAtUm1vYlZCX1lXc0NqdDBrWG0wclVabWZfRXBiS25jMzRpbDV1TUs0dGo4SXprSVVhTmFSanB3aUFSUEhZWHZfNjNiTFh5OTZwdEJHRGg5TlJVVXpfaTdVOXpoOElFTnczck42b2N5aTZOSDVNUUxxaVZzd2NuNE5Bc004YkRCa2VuMnVkYl9xYlF5WkVqNTJhUHR1cXJYRlVkU1hFQjFiMTBnM3ZRNVE3MVNBRFNabVI3Zlh0MTJNcjJNMDJKZ0ViX0EzQ2RZSlR4emJ6cWc?oc=5",
+        "published": "Mon, 14 Dec 2026 05:11:47 GMT",
+        "published_iso": "2026-12-14T05:11:47Z",
+        "age": "1h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Indian Rupee drops slightly against US Dollar ahead of India\u2019s CPI data",
+        "source": "FXStreet",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRmRsQ1NzYXVEdFJXcVBIZjFRZXZuWGlLY0JiaGhpWHVSZUlWb0hUTy10WGEwTGx5RUxSeXJRQzRLbTNlLS00WkE4MGQ2bFFRczhBT3ZlblVoYjZxbmpXcGlsTjZ2ckdiMkdBYU1MUElMbS0xRFd3clVCUWE2OUNMbFNRQzdXUVZ4cVJhSTRtdTZ6dWVveFRpS0VwSVg1RTNmUkpTMEpNYVE3NUd6UUZpNGl6dw?oc=5",
+        "published": "Mon, 14 Dec 2026 05:31:24 GMT",
+        "published_iso": "2026-12-14T05:31:24Z",
+        "age": "just now",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "India\u2019s CPI data awaited as Indian Rupee edges lower against US Dollar",
+        "source": "www.tmgm.com",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1JucTFGUlZlM0xFTWUtU3RleUppS1B6Q0ZMTTBQZ1IzUmppbkhabEFMa0Zwd3RsV1Q3Qm14WjR3QURqUXRCVFdQSzVfSzFUNFVJYkgxY1JmZUtQSjV4MVFXMDZhZUVvakU1c2xZZEFYVnhZOHpNWEh3Q3dKaldQMElDV3owY0IyWFBNdlhfekpUbnNYa3EzMHVNZ256U0VnbHhlOEJmZXVFUUplSWstTUNrZHlVTG1kYkpKM0JhZ3dSdXhsZ05fRTZJMFlFU2JlVkpj?oc=5",
+        "published": "Mon, 14 Dec 2026 05:36:15 GMT",
+        "published_iso": "2026-12-14T05:36:15Z",
+        "age": "just now",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Natco Pharma shares jump 5% after 3% fall in 2026; market experts see more returns in future | Check target, stop-loss",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMDk3RGQ4REZJX3ZEMnBXZkVUSTZHd3EzVlNlTVhPZFRVOHl4Um0tNlZ5VmtPNkRwZzFrQXJ1QmdBUkFnNzJyRU4zdzZwWVQ5RjZwMkhDMHg1RTJ1cUgyZ2J0RVoxdEVmTE1PeVd3blVMWUFQemdoWFRMZHlfa0s2dlczVG8yOTZUckcyaHFWOXVkZll4TGctZU9QYmt3VjFyVTNITjlsODVSWEFaWHNJN0FzWlBDV0x1SC1haVY0VXplV01XNGs0eHRNajB2Z2YxQ2dSZHdzcHgtU1JJNmRxM1UwZXhIMnRGQXBSUlBCSHVhODZaVVlCMFdfSmJ6THB0OUVKdTdpTW40Q212SWfSAZMCQVVfeXFMTmp3Ui1DRHc1T1BGb1A1dWJ4NXcwQ05zQkY3NGV6X1k0a3htSS1BdjBFWDRUcWpVRVBaVWRvNmZ2YWJYZ213amh6aUR1V1NaVkVfUWlWdVNxN1QyVmdJLUJJNE50ZWRUWDExT1B6N3dlZHpBWndjUFlYV0lBZ0traUQxT1NkbTdmRU9WVlp6T2lmSUlKa25oTWtYN0k0Y0RUUFNpcnFINm94SHJhdldGVzBhNHFtLUJ5RDU4SVQyT19XSDY1djlRYVBULXZscTU4RXktb1FKN0xyZ0ctVG41bjloaU9OS2lFeWVUaGl6aGtwRjV2UDFXekwtMUI2ZXg4clRJSURTSnhmc1JSUXhRdEV5VDg?oc=5",
+        "published": "Mon, 14 Dec 2026 05:37:48 GMT",
+        "published_iso": "2026-12-14T05:37:48Z",
+        "age": "just now",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Sensex, Nifty erase opening gains, slip into red in early trade as AI markets turn positive",
+        "source": "bfsi.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNU2lOX0RrR3BvQWRNay1GaFlDVmdoUHZYWkNBM2s4ZEFqdlBaTTZvSjVSd3h2LVVlTkM2RXhyckt1VVJuT0RSTEhUUS1YODJ0UXVEMWgyZFdhYlNtLTRhQzJXTmJIdVZPTnhNa2F4bWlOTkxnN2pHYktZRktkeVIteEtrc1ZMNGM4UkFsd0N6MlN0dHkxTVRWanZxeEdoNVlvZnB0R3pnU2Rnck1zRFpVVDIxMUhzYmRvNG90bmNoQkU4Qll2dkNSUl9ReS15VVdCSzNkNlhUNDA5dm5leEJQX0VuWmNMWjNkbVZ6MnhZZFdoNWUtanI1WE5JdW9OZEJqVzNiSU02WEU3cnkzZ2NxQWUwamNMbjMzR3hLTjc3d2Uxd9IB6gFBVV95cUxNbWJ3VDVIUnVNMmR0dkNyYy1sYzU1RkYzbXJPM2lUZTF5a2Z1V3NwV1V2cWRhaXlLY0dvZnctR05fNzA1RUEtYkZlYmNEYjdELWN2d0ZSalhoeDV1MXp4SUMyTEdlZWxzVWhMbWRvenBXcUhvcmtWMDEySEpSQ25FLTA0SWZ3T1RXSUptbDZQY3BuN3V4X2lvM3FuWFlNVXE5WFhDZUJLVGhpSkNQamNFcHFCZUZMT1owTXFIbWNMaC1fY1B4clRMLWtzMEFDYTRQdFlscWJ1VkxVZkt0bWc2YXBsT05TNHBSUWc?oc=5",
+        "published": "Mon, 14 Dec 2026 05:50:52 GMT",
+        "published_iso": "2026-12-14T05:50:52Z",
+        "age": "just now",
+        "priority": 1,
+        "fetched_at": "2026-12-14 06:12 UTC"
+      },
+      {
+        "title": "Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900",
+        "source": "The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQQUVTb3FGblFETFJ6b0lsOTgzQ1pvU3JQV0VmRHh3YTV0TnlOcDY2VjVNN29jSUE1QTliaXIzNXBxanFDbldRYjJxWWEwTUlIb0ZodkFvWTgtYVk0TE5HLUtkU3paM1dfSWdCa1B4OGNuSGwxQlpaeDd4NThPalY5dXpyU3pCLVJzRVdNVGxvcmFoemJNWTVZWXlacm1GeXRlcm9KaEVvYVJvb0dScHV1RmVGT2lHREI0bDl5d2FGbzhrSVhDUGFwNmJBVG9DOHJVa3ROTzJjRmt6MkV0emhuT1prSWc5X1BmeE1yVG1DSzVPLVRKRnNJM2pjaENoN21Vd0xHeG00WnJzMlR5XzMyR3Y1dVdUS0FONDlsLTFoNmw4dkwyWG14eHJVSTM2V2JHOV8ycHRn0gG7AkFVX3lxTFA4NGtxTU45dkVJZHJBMUxvU3NVV3hXcUZhSi1jNzNvZDF6RGVUZ085a0g0ZzJPVkpaWmEzU0RFZjBGU1MxNmE0TzdfS2ZIQlJKdnlmUlVnSmFSd3V2SXZqR0RMa08wTWxDUlotaDRjdXJsZnpLeTY5dDFwRTE1Q2VOdFdSUVJzVUZYeDlJOFI3dnVMZ2JEWGIxVFV5SGtEQ25VR0FjM3dycTBsR2NRNVU3LXhFN3VZcWoyUmJjZzg0M04wTUV4U0NYTkJIRjdEQnNFTmJEUUNBUnFZTHllRzZLUm5QNFVRcnZfWFNxWXFkcHBZcVJsTGdNWHdMZWtfakV2dC11N21BYXFMZk9GYXc1d3NyVFFxTDVqZ0FiUzBWeXJwS3JyT0VBeXNlck16Rm1tNzdjaTNkTWdUQQ?oc=5",
+        "published": "Mon, 14 Dec 2026 10:38:25 GMT",
+        "published_iso": "2026-12-14T10:38:25Z",
+        "age": "18h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-15 04:43 UTC"
+      },
+      {
+        "title": "Can Gold Attract Buyers as a Hawkish Fed Outlook and Strong US Dollar Weigh?",
+        "source": "www.tmgm.com",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNXN2dWlWV2JSNlRmMFdsanBqaF80dVdjQXhYcVBOSmJVUkVTbkE3dnp0ZzFDVWh6aGcxTUFEclV4SUs0YUxwcU93TmpjRU1YUTdhdExFWDhUTVNlUVNBNEd1S0VGRko2bm1WTGpWTTJRM3RqVV9sRlNRQmVPUnl6NHlHa281dGpGeVRlQmtyN3FNWERBM3JvVjlCUXZvZnRrbHRzZXdLUFk3ZTlEc1JadU5ySWJqa09CTEY5dWN6eTNXOVZ5emFLbDBnTjkteGl4cmFIXzNJa0c2c0k?oc=5",
+        "published": "Mon, 14 Dec 2026 11:21:49 GMT",
+        "published_iso": "2026-12-14T11:21:49Z",
+        "age": "17h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-15 04:43 UTC"
+      },
+      {
+        "title": "Indian Rupee gains due to broader weakness in oil prices",
+        "source": "FXStreet",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRmRsQ1NzYXVEdFJXcVBIZjFRZXZuWGlLY0JiaGhpWHVSZUlWb0hUTy10WGEwTGx5RUxSeXJRQzRLbTNlLS00WkE4MGQ2bFFRczhBT3ZlblVoYjZxbmpXcGlsTjZ2ckdiMkdBYU1MUElMbS0xRFd3clVCUWE2OUNMbFNRQzdXUVZ4cVJhSTRtdTZ6dWVveFRpS0VwSVg1RTNmUkpTMEpNYVE3NUd6UUZpNGl6dw?oc=5",
+        "published": "Mon, 14 Dec 2026 11:43:32 GMT",
+        "published_iso": "2026-12-14T11:43:32Z",
+        "age": "16h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-15 04:43 UTC"
+      },
+      {
+        "title": "Rupee Surges 25 Paise Against US Dollar as Crude Oil Prices Decline",
+        "source": "Hindusthan Samachar English",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTEd5dHd0b3VZYUt4elE3Y1pmZFhtZUVacDZ4ejFGSHlEMUhtczk4aUtCQlI0RXdoTjFuMUUzaGVRdl9OMzdLNjFRcmFkQXhMeGVYTTRqR2tyMXlORXVZckZZZTFsakNxd241SUpSWlpEN1lTYWVIS2RIMnpEQmFmcUdJUXNCZw?oc=5",
+        "published": "Mon, 14 Dec 2026 13:08:54 GMT",
+        "published_iso": "2026-12-14T13:08:54Z",
+        "age": "15h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-15 04:43 UTC"
+      },
+      {
+        "title": "Rupee Gains 30 Paise To 92.21 Against US Dollar",
+        "source": "BW Businessworld",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSTFScks2YVgtVVQzT1FGRElqYlVpX0xlMy0xN003NHEzeTlodm1BRG9EMEVNdklRZkV3SXZQN2dvR0xyUHZXNEViWDlnWjdzYXlZM2g2WFo1LXg0NFp4UEc4WjBBR2RWNmVUOW0yeVpzTFc2TGR0OW95UVRoUHBGdnpnRVlHSG96UVd6TU56d0FIUUJnZ2c?oc=5",
+        "published": "Mon, 14 Dec 2026 18:34:16 GMT",
+        "published_iso": "2026-12-14T18:34:16Z",
+        "age": "10h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-15 04:43 UTC"
+      },
+      {
+        "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+        "published": "Mon, 14 Dec 2026 19:19:33 GMT",
+        "published_iso": "2026-12-14T19:19:33Z",
+        "age": "9h ago",
+        "priority": 1,
+        "fetched_at": "2026-12-15 04:43 UTC"
+      },
+      {
+        "title": "Rupee surges 20 paise to open at 91.99 against dollar on India-US interim trade deal",
+        "source": "Moneycontrol.com",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUkNEOXRyeTcwU1dwc25ucklHMk1lUFdWVUpLYzgwQ1RzMG1KeGJsVjlvaGx3djZCQXJ6Y0JibHRxdFZVV1JMOGw4cGxaeUp1MjR2RGFKNmpYVHpETkhrbEQ2VjQ5RUhpQmRoUVRhTkl0Mm9aUkVLWklmZzYta2E3NnR3dmxDSldxaGJBcVdzTG5oSHM1YWxwRmV2Y3Y2V3VJb0VhWHAxTWJsUTEwT1RGaGY3aTBfeUtQNUJZbUxFYk9DMTZROHdlSFFOZGdodHo3aG5kN0pSX0UwWEJpRjNBMdIB5gFBVV95cUxPc1h5cVpRMTY5ZUp4anZhRmJyWTNHb0xNX25lRjl1MzZzQ0pRWFdXMkExTVdpYWdCX1FaM1Vtc0w2UHdpQlN5MW1jMmhRdXJaeFh1WmUwdVVmNVgzZUVxbnhNSF9RSVNQTUNYZVZSUGdXeEJYV0Q1RkV5OHI3QWZDbG5wY0wwSTZFOGNiNHpOVmNPQmR1a2ZCRXI3YVJpa2RHMkhBU2dlX2pfa2RiN01PZzFReHFreDcxT0xMbndVRGMwZzZDVE9hNU1UbjRubFBZR3ZNNU56ZXpFRk4xWUJvRGZ2dm5ZQQ?oc=5",
+        "published": "Tue, 15 Dec 2026 03:56:27 GMT",
+        "published_iso": "2026-12-15T03:56:27Z",
+        "age": "just now",
+        "priority": 1,
+        "fetched_at": "2026-12-15 04:43 UTC"
+      },
+      {
+        "title": "Rupee Rises 15 Paise Against US Dollar on Inflows, Weaker Oil",
+        "source": "Rediff MoneyWiz",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVWx1cXNjNU5JcFRIV21MQ1FtSEs5aHk4aFN4NWNVbDgzQi1VZ0hmdk1KODJ2Y1doNnU0YWM4TjBrZDEyQklEMXR5VTdweGhkaS1UMElKVF85bVRKMEdJRjZLSndxc19kaWZtODFyNzhUQm5ERnh5NFdiM21uVzcxNUtpakZwNVNqRmZEdmVBeHF3VkRGdm1DRUhIeGwxWG1pbjFKeDZoQkRhb3lOMHpHcGxR0gG3AUFVX3lxTE9QWDZmOVhITjNmeHJ6U0Utc3d3a2RjUWJoX1dSWFdmUG9vZUtVMU5yV0lHX1dPVi1PcGNMMDJXcURzcEZ1aFpSQzBiN1JReEt0dHJyYWliMjdYdmhsVFBzZm1yWVFORGNnYW1yX1o3MWp2VWZLTW53SHIySnJ0QkV4Z1JrbmQ3dVAzNkxmbDhQNVRMc21ZeFBBUFQ3TE16ZjV6UUdrREg2TzcxWE1Udy0yOXh3bVhFTQ?oc=5",
+        "published": "Tue, 15 Dec 2026 04:18:45 GMT",
+        "published_iso": "2026-12-15T04:18:45Z",
+        "age": "just now",
+        "priority": 1,
+        "fetched_at": "2026-12-15 04:43 UTC"
+      },
+      {
         "title": "RBI Hikes Repo Rate by 50 Bps to 6% in December 2026 Amid Rising Inflation",
         "source": "SCC Online",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTzlXSWJCY2owZE9rU0Fwbmo3LTQyVi1EZnFJV3MtTG9aQmxELXNqUEFDRWszMHRLcGNDa0l5aXQyV2ZkWU9MN2lpdjVKTW5wQVM1MXlqbURjT1JWS2tfRlNHTExlby03OEhoNU54WEVBaWJWdXlYV0lzZEIwYVNhQlVkS21feEwtSFd6NnhfRUc4VG8?oc=5",
@@ -1007,6 +1007,36 @@
         "age": "yesterday",
         "priority": 2,
         "fetched_at": "2026-12-11 17:51 UTC"
+      },
+      {
+        "title": "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment",
+        "source": "Kotak Neo",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUlozZWRQdFNJQjJRQUNGN3lDeXplTFZvSW5ZdkI5MkNDaUVJTEs0MXpRMHdKRE41bkhVa1lIY28xVzJfZXZyQ1ItQlBEcnNBbDlxdDN2eWRvWjZ3eThrcE9seVo2bGVkczBEMjRXdmNLZjlqaTV0bzdVbjY0RlVJalhJcjI2blVYY0Z3MWJqYUFPc190dGYzRlRmTmRrbFhHZGZZc1phUlkzWFdfRXJIZFZQeVlkVWx6YzIzR0pvbWl2OTJIZVk2dkczQWdsSGlqOXh3ZXd4UVVhNHVxMlBlWG1CWWY0c0ZzQ0pYd1gtdmNkYTQ?oc=5",
+        "published": "Fri, 11 Dec 2026 03:01:41 GMT",
+        "published_iso": "2026-12-11T03:01:41Z",
+        "age": "yesterday",
+        "priority": 2,
+        "fetched_at": "2026-12-13 01:53 UTC"
+      },
+      {
+        "title": "NIFTY 50 (^NSEI) Charts, Data & News - Yahoo Finance",
+        "source": "Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaWUxfVUV0cDBxOVRpSU5GNWhWbTlrQTNvNUdSSXZBcVBJTE56cEhsLTZzbmQ0T0w1SVVtUzREczdFYm54VXlDU0RLSFVmZGowWHVvNzJ3?oc=5",
+        "published": "Sun, 13 Dec 2026 22:46:25 GMT",
+        "published_iso": "2026-12-13T22:46:25Z",
+        "age": "yesterday",
+        "priority": 2,
+        "fetched_at": "2026-12-15 04:43 UTC"
+      },
+      {
+        "title": "Why the RBI may raise rates further",
+        "source": "The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVvQTJGaHlzMWlUdEVmdE5wY3BDMXNjcjZudjE4NnJwZmh0Ukp0aS1mMlBoUGNQWV9wV2ZtcDlVemlsUUNEeWdLYXFlRFUzU1pDeUZLdnkxN1RLVmxUVFNuM2NZZWZtd2liMDNFazRyZEk1cHFiMG9ndy1ZM1p1WC1RTVpJNjZwb0FWQlhzOG1JcGc2YnNfNFdlalNIQdIBpAFBVV95cUxPSGZocHRBZGl0MG9pZy0tMUVkR28zTGVqcmVrczBRWU5Md2YtY2lQdWV3QUNlQm4yWUw5bFJ6ME50bll4eS04aVBnTVV2Y3JIS0FWWEFwUi1adTRMbE5tMlo0U2wtT2MtN01oVE5MT1FYV1h4TDlocko2UFRMMU90cVNOSHoxQ0N2RnN1SFpHSGp4eFBfZWFkcnZKVmZZTzF0Sy1iNQ?oc=5",
+        "published": "Mon, 14 Dec 2026 03:00:00 GMT",
+        "published_iso": "2026-12-14T03:00:00Z",
+        "age": "yesterday",
+        "priority": 2,
+        "fetched_at": "2026-12-15 04:43 UTC"
       }
     ]
   },
@@ -1017,10 +1047,10 @@
     "bear_points": []
   },
   "model_info": {
-    "training_days": 6244,
+    "training_days": 6246,
     "features_used": 27,
     "tech_features": 19,
     "macro_features": 8,
-    "recent_1y_accuracy": 51.98
+    "recent_1y_accuracy": 51.19
   }
 }
