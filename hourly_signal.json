@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-30 17:26 UTC",
-  "ist_time": "2026-12-30 22:56 IST",
-  "hour_label": "22:00 \u2014 22:59 IST",
+  "generated_at": "2026-12-31 11:37 UTC",
+  "ist_time": "2026-12-31 17:07 IST",
+  "hour_label": "17:00 \u2014 17:59 IST",
   "market_open": true,
   "spot": {
-    "price": 25078.65,
-    "day_open": 25322.3,
-    "day_high": 25496.3,
-    "day_low": 25027.25,
-    "cum_return": -0.96,
-    "vwap": 25220.58
+    "price": 25309.9,
+    "day_open": 25113.45,
+    "day_high": 25309.9,
+    "day_low": 25045.1,
+    "cum_return": 0.78,
+    "vwap": 25148.44
   },
   "signal": {
-    "direction": "SHORT",
-    "confidence": "STRONG",
-    "prob_up": 33.3,
-    "prob_down": 66.7,
-    "pred_high": 25129.1,
-    "pred_low": 24927.3,
-    "orb_status": -1,
-    "score": -5
+    "direction": "LONG",
+    "confidence": "MILD",
+    "prob_up": 60.0,
+    "prob_down": 40.0,
+    "pred_high": 25425.85,
+    "pred_low": 25271.25,
+    "orb_status": 1,
+    "score": 3
   },
   "options": {
     "pcr_oi": 1.0,
-    "max_pain": 25078.65,
-    "call_wall": 25278.65,
-    "put_wall": 24878.65,
+    "max_pain": 25309.9,
+    "call_wall": 25509.9,
+    "put_wall": 25109.9,
     "atm_iv": 14.0,
     "iv_skew": 0.0,
     "straddle": 200.0,
@@ -35,7 +35,7 @@
   },
   "gex": {
     "total_gex": 0.0,
-    "zero_gamma": 25079.0,
+    "zero_gamma": 25310.0,
     "regime": "UNKNOWN",
     "strength": 0.0,
     "is_positive": false
