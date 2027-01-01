@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-31 17:41 UTC",
-  "ist_time": "2026-12-31 23:11 IST",
-  "hour_label": "23:00 \u2014 23:59 IST",
+  "generated_at": "2027-01-01 11:52 UTC",
+  "ist_time": "2027-01-01 17:22 IST",
+  "hour_label": "17:00 \u2014 17:59 IST",
   "market_open": true,
   "spot": {
-    "price": 25309.9,
-    "day_open": 25113.45,
-    "day_high": 25309.9,
-    "day_low": 25045.1,
-    "cum_return": 0.78,
-    "vwap": 25148.44
+    "price": 25275.5,
+    "day_open": 25206.3,
+    "day_high": 25339.95,
+    "day_low": 25138.8,
+    "cum_return": 0.27,
+    "vwap": 25275.04
   },
   "signal": {
     "direction": "LONG",
     "confidence": "MILD",
-    "prob_up": 60.0,
-    "prob_down": 40.0,
-    "pred_high": 25425.85,
-    "pred_low": 25271.25,
+    "prob_up": 56.7,
+    "prob_down": 43.3,
+    "pred_high": 25366.4,
+    "pred_low": 25245.2,
     "orb_status": 1,
-    "score": 3
+    "score": 2
   },
   "options": {
     "pcr_oi": 1.0,
-    "max_pain": 25309.9,
-    "call_wall": 25509.9,
-    "put_wall": 25109.9,
+    "max_pain": 25275.5,
+    "call_wall": 25475.5,
+    "put_wall": 25075.5,
     "atm_iv": 14.0,
     "iv_skew": 0.0,
     "straddle": 200.0,
@@ -35,7 +35,7 @@
   },
   "gex": {
     "total_gex": 0.0,
-    "zero_gamma": 25310.0,
+    "zero_gamma": 25276.0,
     "regime": "UNKNOWN",
     "strength": 0.0,
     "is_positive": false
@@ -48,7 +48,7 @@
   },
   "news": {
     "count": 100,
-    "sentiment": "MIXED"
+    "sentiment": "BEARISH"
   },
   "analysis": {
     "full": "Analysis failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer a",
